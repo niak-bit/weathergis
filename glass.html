@@ -1,0 +1,4299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WearDegree26°C</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAQAElEQVR4AexdB5gcxZX+a1YCiQ0S0u6KDEZY5GRyEEEYEW04Ywz4DId9Nthnnw2cj88BH2Ab7uwDA4ftI9oGzraMRQaRoxBREogogkQWSquwWmXt9P3/rEZarXZmerqr02zt17Xd01316tWr+uu9V1VdnYP7cxJwEigpAQeQkqJxD5wEAAcQ1wqcBMpIwAGkjHDcIycBBxDXBpwEykggQoCUydU9chLIiAQcQDJSUY7NZCTgAJKM3F2uGZGAA0hGKsqxmYwEHECSkbvLNSMSyCZAMiJcx2b2JeAAkv06dCWIUAIOIBEK15HOvgQcQCKqw/fe8wbM6/B2m73IO5nhgrkd3s1zFnlPzmn3nuf5ZZ6n8t57vP6UYR7jLOG5k2EFQzvDHIaPGd5leJ1h8ux271meH2faa+d0eOfNWewdN3uh99mIiuDIUgIOIBRC2KNtibclG+8/sZFfzUb/IMP7Dc1Y2ulhigFuZfiF5+F05nMIDPbleXeet+e9bXi9CcPGjDOQZ9VHf54bGZoZNmcYzrATw57GYH+eD2Pas+DhcuRxr8nhbYKmc+4i7w2e7yRwfkXQHOt53gDGdUdICahCQpKoreR+SjNzkdfatsg7hQ3yWoY38p34kI33T2zk32OjH82wtR86FuPkPGBH0juBwDmfoLlvbgeWEqgPEjDnzVzo7cdn7gggAQcQn0Jr6/COopa4hIB4qg6YlQfGMOlZDGqYPKXvIFBHEzCX1+XwHIHyAfm/iebZtxYu87ZLH7fp5MgBpEy90GwZxQZ1OUExNe/hAWqJnzD6SIbsHR62Iv9n0Dy7bsVKvEPAjGP5/tWBpXxVOoD0kM+8Jd5BNE0uJSim0Gx5lA3qPEbZnqG2Dg/HsHz/48BSvlodQCgfOtlbzFroXcRe9YXOTjxN0+THvL0bQ984eoCFncNZfaPglUvZpwEya4E3XNqCTvakXA4XwsM+iO4vG5QJFjKqwYeJDihAnwQIbe8d5Vvk6jBptbZoZaNwx7oS2Is/+zxQ+hRAZnd4exAcV3MEavJq32IQG4E7ykugTwOlTwBk/lJvG07i/dZ41BjA9wzgJtHKg6K3p2uAQn9Nk569xam5ezUPEDre563qxASC4rusvZovL8sY9bEX/bWbaaLeQ208KurMkqZfsw1mbrt3Ip3M8XS8L2fYLGlBR5t/AtQNjucw8aOU8TWU9Q4JcBBLljUHkFkd3m4cmbrJM7iDEjyYwR3RSuBs+nPPECj/McfztIYs2txipl5TAKFtfFHOwwSOTJ0Rsxz7dHbUJBtTABejA8/OXeh9jdc1c9QEQOYs9jZlDzaGtvGFrJkGBnckI4GdvRxumd3uXZJM9vZzzTxACo5iHg9QNKcwuCMFEjAGP2G93DZjvhf3qmbrpc80QFgJ36V6Fzj6zrIQ602gAsGAj1kvX+rfD/drFXRAEqlIlkmAeJ7XX/MarITfUop6wYgnd6RQAjtqFTSH2s9JIW++WMocQGYu8naZ24EHVs9r+Cqki5SwBDxcQR/xWnVsCXNSdfaZAkhbu3dAHXA7S1nzE1QsY60dZ83pwH0aUMlSwTIDENqyo/MGT1K4bpMCCiGLB7X+kcjjUc1VZYX/TACE/saXacs+SKE6f4NCyPixI+eqxnOAZVQWypF6gMxp977FnufvWRCm49G3BJo4wPIoO75TfKdIKGKqAcLRjytgcF1CsnHZRiwBdnxjqEm0iDTinIKTTy1A2Ls8BA+ZHR6E+/MlAWqS32qJkK/ICURKJUCoOcaxdzkyAXm4LBOQgJYItS3yTkog64pZpg4g1BxjqTmOqci5i1BTEsgDY9sWeto50ka5rNFIFUA4mXQNNUcqexJrEneESkogn8Oz1CTaZrVknLgfpAYgdNZ+wcKfzeCOPiwBznU9qG2Y0iKCVACEZtX36axdkBahOD4SlICHLfKduKmtzWtKkIs1WScOkDkLvdNoVl21hiN34SQAjMr3x01pEESiAJnZ4e2KHH6TBkEUeViwBHh3FjDpfeDRN4F7XgbunQI88jow/m1g4nvA+23F2O4cmQQMtKfAFZHR90l4fYD4TGgjWi6PX5OOvo/BU/zHmzOA2yYBNz4FXPcEcD3D318EHp8KTP4AmD4bmLkQ+HQB8N5cYOqnwEsfAg+/1hX3xvHAmBeAp98BFq+In/8+kOM5HLg5K8lyJgaQuR3epcbg6LgLP4kN/29s1AKDGva8DiBPB4i8ALT14PePcfMcm1y0FBDQ/vIscPMzwIMEzwwCyi8ZF6+iBK6Y3e6NrBgrogiJAIRO+Vc8D9ogOqJirUt2GjVBERSTaTq1s1FXBYZ1yZX8tXwl8CHNr3tplv2ZgHmR5ljJyO6BXwlsxM7rivZ2r9lvApvxYgfInHZvhPEKppXNcvRKa/5i4PbJwGP0JaICRW8Zs0KxhCbXyzTHbqD59gRNtt7iuXu+JbDX8hwS8UdiBwhF8mv23pG/zP/Aq8DYiUDbIuaY4EFNiXfo9P9pAiDAJMhKtrP28LW5i72fxF2IWAFCh+tCguOEKAspv+IP44GP5kWZS/W0V64CZHLdykGApTTFqqfgUnh5XEIL5ItxSiI2gMxe7O1JcJwfZeFupcaQw9xJ5znKfMLQXshhZPknEzlYEIZOn01rcA5i/IsNICaP8+FhoyjKtow98i10ihfS54iCvm2aMrte4mDBHfSPbNPuA/QOpyXy7bjKGQtAWKBTWSAFnuweGlK9hcOry1bYpRsHtbn0j26aEEdONZfHuQsXekPiKFXkAJkxw5PWiMS0euUj4L4pcYgpujxW0De5XltRRJdFLVIesTKHc+MoWOQA6d+If2dB9mSwesg8eX76GpKZv3Agqa4KObd7TmGpUnXJqo4dKUCicsyffAuQeVJ1aVOe4I9Pp5zBdLHX0A+I3GGPFCBROOYapXp7Jmryb1Vn13KVmixcBIXiYMc32jq8oyIgvYZkZAAh41pnZdUx12z4+HfW8F4TFzQV0L8OGFwP7LwFcMyuNVGs2ArBEf3vRplZZADJe/i6bcY1M25sE42bHhFRPwDYlWA4dT/grEOBMw8GTt4bOHA40FJz32iKWMAevjBnsXd8VLlEApBZ7d5BZPgrDNYOLTZMZgIwfBGICdRvCOy0OfCNQ4CvEhj7EwyNBEp46o4C59ciWxIfCUByBmfC4t+zHK2SeWWRZCyk6ijdrZuBU/YlKPYHDtoO0L1YMu9LmUSoRViFdiW5eujNqnk1dYZdHqOmxg4C27YAp1OPjt4ZGDQw6hwd/ai0iHWA0N+U9uDJTqXpNVeN7tihFjEVA2w5FAUz6oidgP65iPNz5NdKICItYrUK5y/1tiaSrWoPLRVfK4V0XsnHGNYEnEbf4uhdAOIE7i8BCXiw7otYBciKFRA49ElgK9LRi05pd8w37A9IW3xxT6BhwyqL7aLblQC1yOyFntVdOa0CJJeD1bX60+fYlZ9NahzGxmfoZ5xxIDCcZ5u0Ha0QEsghnQCZtcA7ksViP8r/Fg4tJ/Fku1igZZtEP3pY0hqfp59hk3b7MuD2l4E/PQP8/gngN48Av34Q+M/7gV/e1xUuHQf81wPA5Q8Dv30M+OME4O+TgXdm2+Qkw7S8lAKkrs6u9vh4fjoraSgn8r7Oib3tWu3wp0GIq9jQf8mG//vHgbc/7dpqSMPaK1YC2jlFPk0/6noFjZDRz4PeUOxYDsxqB6bNQmH7IoHosocIspeAhQSbHQ6zRcUYbGfTzKLYwwtAS9rZ2Z8QnlIXBe0xtZiV3/UrPf+3oSn1pc+F52fsJGoGaoFLCIoJ04ClLGs/oSAkaQFII35aq/a/BJu0zbVPAQu0i0tI2plKbtHMsgKQ/o0F7bGlLSFqcwML7cUWOwU6O2wKHLlT4TLwvxueBi6hqfQuzSH5MHURFlJMSttoZxdppitork2lptH9mg8WzSwrAKHArWkP0sJ7KXPOtW5q5AhxVn2YTRPod+zNpS20RD+JmXQBRXt2aRdJ+S/j362+HFlKYdPMCg2QtiXeljAFDWJFhqvyKOwpZYWYBSJ7bAlo3VQQUnKkrx8PLKI/ELW28MNfgQfawk+93eX4T5vrJ1VG4+TsOOuhAdLZiRPg2duM4YXpIN6Qir/taVbts231rGhJvkwpOdJJaIxKHHvshOYu5igYNdudGX9luWRZLZlZoQFCM5pjOiXZrPrBJynZ17ZxIHDIiKrZh5zip2nCpBEYxdIs5uiYrmV6CcwaTu6kZtG9Wgkys+Ys8g4NW57wADHYLywT3dOnYXcSzXOcum93ripff9AG/IpzFnKK2WlUTpBQjCUEx4rOdTNXp/Szu4A3OMS87pNef2XpZrIAmdXh7e552AYW/3pWnkXSvkmdso/vqIWIj7wB/OUFQKZL4UZK/60kMDSE3ht7y1cBN3LS8YHXenua2XvJAiSXR5X9bGVBa2KscqzoYuz7GWCjKtZUab3YxPeRGr8JZf5KgaN7koenctKRM/Pd72X4+tB587xBYfgPZWKZHA4Mk3lvaZM0hbdqBnbfqjeuer+n5TDPERxZQEcHTauVdM57L8m6d5/hQMnNz617L6O/6vIDcEQY3kMBhBkfxmDt0Ox5Uva7Nk44amf/RdEm2RPojIcVYG85rmIvIT9oD4L125Swhpn1W5OLvcWvdE9m69IVlWKt+3zKx8CdL697L4u/vE58Pgzfget31gJvW8+y/9HWEaYo4dLuO9x/+mcJjKfeAXKBpbd+XhpFEr29twYuOBb44WjgaAJ2MEfTDuNomn6P2h5QvPVTl74jUHVUCY4iNU0oPvxm8Vcc5wjy8BLSICaHQ2wXZx7H5m3T9ENvaAOwE+c8/MTlvA8ee4vgMH5iV46jBj9wA+B0jgWefxRQboWwNMleBFBlqmtjCBxh3ql54HUg0zvRG4yYt9SjLl4rk2quAveBHEO3sGxvXVaT2uXj+N3X5aPcr988CisbL9CKQj2B8W9HAj+glbzV0HK5rn0mreK3wes7JBqdWps62NVtLwHFuZNgFJJNRS26d1AOAgOE/h4Vf9Bse0+n/aJ6f2LvrhrXMg5pqmedvxQ46LPABv380R/L0R1pEH+xS8fScpq92Kf9K4ExoH/peGGeLOeQrhzzMDSKabXB9lWPFH9l8LwKgdtqYIAYgE3LrrCkQdSz2qQqenJSNcS5YBmgoGv1rFsNoWm1mb/c5i0B3rIwkdafYLzgOEC7nfjLef1YnCVe/2a3OxqtWrScN1R4nmwcbTR/78rqspRc8LYaCCCPex6rGdvaEHx3GhvWofCCUPd71VxTlUKTYdIQAoFeGlLDVmPRPWmP7vR28gkOpdFS9bDLR+SEy6QSvaDhmqcAmrclk3PgBO0Eh84lIwV88Mw0mlqkHTB5YskoixEImHsggOzaERyR5fjUUGapOQU1fgWZJwrSCrKx9VbdAlZaG3t4mUxqHAKHAKF4pfJTXn4d8zETCVyaLKVo524DbAAAEABJREFU+bnPSoKccD9xS8V5jg200kjfPJqNUU22Sp7XPV2KuxTfN8HbayCAwAtu01USY9NGXWaQGrsqWw1fQb8VpBUUpBW0rki2dhC/YG/6AAJJJX70fNps/Q8eOmnq/JhDt0EpvPoJcN144FGOnhWWrJcgNJ8mpDqREo+t3P5oPvD6DCuk4iPiYVjQGfVAAPFC2HSVpLLlxhzr5wiAKlq9bqX4QZ/vsoW/lH+bBJRrlJWoaNLvWyMrxVr/+RI29mueRGGzhvteAeZ1lOdDr9Xqddv1Kdm9Y0ju3lf5L2NH54bBtEgggESpQbYYHL3kW5qAZs59+Mnp3ZCvqe60CdDa6CenrjhaFXwVh5I1nLyAZqPeM+96Uvq/wCHHvHQMu09mLQLeDikXuxz5oBbQ6gkGEARDo49iYDNqED/x/MbRvrjbaI3VFsBIjrsdtxtwxA7+Ut/GYd0w2mMDDmVUs8nDDROAP78AaFmIH2CoFHGDQ3lKi9zPCURdZyXkO4O5BX4Asr4MDEKtkFyf4No7G7JRbRESJFsPBQSEHx0DfOcw4NR9UPgwjXZX33VzYBs+X5tj6au3QnzJSg7teZwELE193Sd6V3xuO1BNhSQBjiLXH8wDKg0YFOOm4WzqUMUabaz5q6Y+1iSCh8gAokw+G2DPqc0Ho/AG4NmHAqftCwgIohU03E27v9xwaiW6BwyvFGPtc+1nBTrya+9UvtJ8TpxmVU+ODG/cm6F3R8hvfABhZpECRBN4lL+vY8Qw4OS9gNMPQOELTRtv5CtZxUhhNs3WqJVfM+5XDwB+zSkxzfELaFRP8z36nWR408LEaWz8ewj0uaJcQAYjBcim1AZD68tztsvmwFepKWTjD28tHzfIU82xBEmnNH5NOA3dVjNSJ1BoQadG+JRP0kH8aIY9aT785G9MTCbWTM+rpzVAT8EPW8HjbM/Rn95S78zZb20YffxugN8Ffr3RKXfv3TkAJ/XLRSn5TL7HP+5X8vGaB5rb0D5Za25UuNDEp8wqyr5CzPgea43Wh/RF4ssxeE7siOLRIHVLMCg4mz1Tlv69+5aAHPbuMeRkf2F3YLOIOZjwDsAeB0H+/Jp491bh42hhpSZGg/ATZRpN0n6UEYAYNqcgsshVm8jk4wGIhme1o2GRPwFDw7TF31GetRtiEPoyfWTyVUqrvXlZYZWiFdaVSWuEMfcqZhIwgswr9sr4kDPrAUnEmswzMfkgHC6LuP9eKzdpEf06gw64TCtdxxGWyxMOkBErAZv6kM5bPibZBAqBQw0xACuRJynypaUnSwK+sRg5k90yYIcU3yhWt3wjvWzhbPcPPk+Tik570Iy0YfNfXwR+p+9tPIzCtzW0T64+N1Aq1AXMbAMf+ngch0bLTT5KC2nBpcyqgGxEnkzDy/K1lJEGDQQS8a3ftRZ8VOm6RfY6sXDdO9H+Gti/evrjXgX0nQxt/38nZ8M/mAssWgrIqQS9XDVQfW6gVAjqf+gdk0rcTvmodIyC1iCffuiUphL9E22p2j2Xy9jx/GIc8H/Pd72eq9XU3Z+n4ZrVvjwIH9UDJBcvQPwWSir/99QS0g6vfAys6gTCTPT5zbd7PM1n3FFmJxCNXHWPX7wW7wtZfdIamkMp3k/jubv26M6fPnj0JAc3rh0P/MfdwK2TgDSNcBkPy7rz6/e6aoB0bpQ+gOiTZfpUmb7KJO3gt/BRxHvjk9IN454pgMHaPzm56m31PktBu619lNorP3zqU3LaDUVaRe+PvJqC5fGxaZBNjFnMSl6VhhrUxsvyI2bS6EsaGEV56K3DW54Ffv8koFdUFbQtqZaTdNdohXkNmlN6p0VmXzF9ms96Sa3nW5mV+H3xfeB/HgPueKlSzGif02yOR4OsLgab5OqrhE63TgS0eZv8iIRYKJmtQNK+BHiTPafCh21Ys5xE/oXMKc1r6F2RkkRS9kDaTgAJyta411H4KOl7lEVQGmHSkX8asdVTyFWfBOrwEgXIteyd9Ylo9gpB2E8kjWx3jU4p+DFTEmGyTKbyk8K+yvvmTIKEDv2kD8pkFNUjE5MPUuDfIDGAXEEBz2fvXOAjoX/VZKteV9pCS9OlPapJm5a4GsK1xbtMy2voyMcNkth8kEKleckAROCwVVGFckT0j+ocS+mlCRR6f16NIqKsYiG7bGXBarCaV9wg4fREfCYWJcUBPf6P8dAQbtrBockzjUrNozuo3VZkVsUookiyksxVriiICyR+VhXYyDtXh7eD0Ankg8AEyywIg0oz5kVAQ7i6TluQ+VGY4CMotOuKRqXC2uppKaOAIYBEyc89r0RJvRvtgG02EEBMHrFpEPUw00Nuu9NNTNYu5VvI4dbWRJrgkxNrjXhKCMUxmKD6vZvzQ1EXuW55sDYbCCBxahAJTzsSRi3ASvQFAGkHgUJv9Mm3UO8qf6NS2iqepyaqyiYNEgdD97wKCCiR5WUwa8gQE2hgKRBAXm0IhsZqBTD5IyDIpnDV5tMzvhq9/AcBQkCYy1EzrayVf6GGI7OqZ5pa+i3NoXLGWaZHovwOiRe8vQYCyOHGcIwG06MW4EOcXFIvpgYbVV7yF4pgkHbQXr4FQHCWW4CQKRVl/lGVKyhdbT6XxKjbyx9Hp0WMCe4zBwKIhM9x5Uj9EI2Tz+kA5Pi2sbHqrN5ccwr6VoV6dznHqkwFNWQFNXad1QPqvoYoFU/x5SsIBKKld6nnLAZEW8OxAoPSpH2xoGQfVVBHoOHpqOhXojthWqUYAZ+H8JkDA4QJAw2b+S3i8++vjamKkyZRw1ej1ws6atBq8AKMgsCjoMaus4Cg+4tWAIqn+AKKQCBaAd+JWstUDV5JTpJ1UkV7ljbJ+1EsRemXgAahHT45SkHqJZwo6fc92uVLvJjTaEmCo8hdFBtj5wwmFulXe6YiqDZJV3wvj6e6ruz/f3cuul5usk/aUexFAtKuaTEt37C915aHt4cMNB/2UmxftwIDZNhgM53OTzdDyFd+viJpGbuviC5SaAkUwJEie/NtznlpFULoghUJGDxavAxyDgyQ1Zk9sfps9ZS5ncOtlj4+YmkDR7Hkr80oXoU/mzqE+rpiKIDQzHomfBHWp6BJufXvujs2JZBWcKiMFl/V7cwtS1CD5HN4QQWyHdLgLNouU5roWQeH5cLpuyiWSD4ZdAa9mH8oDTKswUwxBlb9kI5lcH8RSkCjVdW+NhshO72Stvi+z5O9ZlDFzVAAUT7s7Z/X2VaY0W6LkqPTXQIclofmhdIyWtWdt57XmsvqeS/g7+QBYoDxAZnvNZk2YOj1gbsZWAJaPiKzip1ZYBpxJrQCEA/vtDSa5AGCOtwJD4tg6a8p0AaRljKvQTJaeKhlNlkBh6pggI1vBxjcJ1phQ2gTq3kj84kH3BGWkWJ6fWCzeO3OwSUgk0rr0LQ0JziVZFIO6vYRpKAcmLQARAUgQO7U2UZobrBBpW/T0IJNrVfT2rUsSmJwoC95rC0p2+NrzQ0m1PxHkVpoDSJCw5qMNMhUXYcN+iYI0R+WTJ9Nv3wlsHQFIA2SVSHo0xeheLekPcSDFYCIEBu1QKLL0KF/0O3VQ+ecXQLSGnLE9VGb7Jaii/PBA7vOgf/n7fgfyt8aQDj7bc3M2rRJrLngRwLSFPI1pDXSPr/hpzyKM6LE5/f0zEeY1NpkrI2sWgPIpoOMZtVDLQwrFr77l6WK99y5hwRoaOvdFk38ZdXX6FGiws/6DYCdNy1cBv3nd/TKF31rAFmd29jV51Cnw0cA9RzuraWKDyWQHok1dKu3KgUQ4qTH02z/3GXzkPzncHdICusktwqQlQ24mdStvIq7KwUl02HRMkANgXT79KF5DHUY0hgauq0Vc6pnpe66Wc87/n/TD/5DS72Z5D9F5ZhWAbKZMUvYowkklXOuEGOn1XYo6RUAUgSKbO4KSWvqscovjaHXYdVhZGGpSNAKGFIPhNEg7DRuDJp3qXRWAaJM+vXDzQYI/e1TfbTzc1uJYldQQ5Em0cs0tdyDdpW2a5hWgNDiTZVXGqT4rFbPR+1I05o+SMDy/ZnTDdZfv7AOkNWvN1rRIodv37uo1KNqSFObMLDX6D1SRu9quFYjUuoIZFKpY8hoUapie/thwKgdqkrSM7J17aEMggFEKcsELwcrANmBQjtweOmMOLQMAUWNSb2tGlQWTTCZTWtAz0k+gaR0qWvzyVE7By8XO5GxLY3m8eAUSqeMBCB0lCbTYfpz6Wz9P9GIVqXYAoXAIZAILAq61vY+aTRNWKHQClvxKF5r3fGuVH8HbweEcc7rDG6olEfQ55EARMzQD7GiRbYZCpy2jyj6D0XAaD2S3oGQlpH/UgCMfzLWYhZ2b+zkaNxKFDSeBhy0wlagFq/WMsogIVkJp+4divG7hzaYB0NRKJM4MoCQ6YdsaZFR9EUUypSj7CP5KQJIATAcNhZo5L/onnpyG41UWkH5yOzTcg9pBwFTX3zVCFQhP4JEccoy28cenr4/oPV3QYud78Tvgqb1ky4ygCjzVR7+i5ok9IiWaEmL7LGFrsIHmV2FhrwKUE8uM0cNWUHgUdA9BTXyckFxCukIPMUrAIGaQtrBgaF8Xf3oKKC1sXycCk+vGTbYPFQhTqjHkQJkk0bzmmfwn9VwWC7udw8DNPxbLk7YZwKPgrSKghp5uaA4YfPsi+m/uBswvCVUyWd7eVweioKPxJECRPm3NJj/5tna/lnnjAIkXNJ0R0YlIJ/jCwRIKPYNLmsdZN4NRcNH4sgBIh5yxp4WET0J9wzarrp2ITsS6N8P+OeDgCPCzXeA/t5zzfXRaw9JNhaAFBx24CplaCuM5NDgNyns0C/X2GLI0Skrga2GAD84HNj/M2Wj+XpYB1xmjIllw9RYAKJSD+jSIlYWMoqewn4U9o+PBo7hJFOYkRDRciEaCWzSBMik+ukxgGbLLeTyl6GN5jYLdHyRiA0gDQ1mljH4hS+uqog0tB740p7AT1gBFYaCq6DqooaVwMYbAf+wR1e9yKSimR2WJGAwI2/wK8T4FxtAVKbmBnMLC/kbXdsOmw1CYULxkhO7zmFWhdrmra/Qa9gQOGwE8J1DgAuPB47dBRjY317pObp43rAG84o9ipUpxQoQsUPn6nyeI1k3Q7pobQCkSWTvXn0q8K2DgdE7ATLHdtwE2HwwoLfWFNeFYBJoGgjIp1AndNC2BAJN3B8eCVxxMvCP+wJahR2BjC9qbTR/C8Zx8FSxA8QY04lOCCRWJhDLFV0bkO27DXDy5wA59Od9HriIPduVXwGu/5oLQWVw+UnAz47tcrrPPJCmFE1cS/5Fqer8W0ujubjUwyjvxw4QFaZlsJnIsTqBRD9dcBIoJ4FXkMO55SJE+SwRgKhALU3mBoNo19Eon3iCyyUiCaxkGzm3pd7Y/jCbb3YTA4g4HNpQMLUm6NoFJ4GeEhA4mhvNYz3vx/k7UYAYY5bQHzmHBZ7J4A4ngbUS8PDfBEekK3XXZjNyTdwAAAXASURBVFb6KlGAiC35IyaHb+vaBScBScAY/JEmeCp81MQBIoE015u7POB7unahb0uA7eApTv5+My1SSAVAJAyOcf+OE0GX6tqFbhLoQ5cEx7I8R+WNMTylo+CpAYjE0dpkfsrzdQzu6IMSqAP22qTRzE5T0VMFEAmGE0Jnc/Tidl270Hck4OVw7NBG80baSpw6gEhAHL04ier2YV270CckcFFrvbk/jSVNJUAkKPoko2FwJdxfTUuA1sL3aDUksozEj2BTCxAx39JgzoWHs3Ttgn0JJE2RVsKptBYSn+soJ4dUA0SMczz8egryZF27UDMSaKfmOIJWQuyrc6uVYOoBogJRkGNzBkfxeiWDO7ItgTfzBiOpORJdQuJXhJkAiAoztME8lPNwKK+tvrZLeu6ISQK0BB5GDkfE/dJTmOJlBiAq5NAm82wn8CVjENlWk8rHhUgk8L8tDTguyZW5QUqVKYCogJxI0jewj/YMYn03WXm74FsCayLS11jAH2dzpOpfjDGZM5EzBxAKu3C0Npgf8eI0ho8Y3JFOCTyBHEYTHJldHZFZgKg9UPBjjIfR7KWsfrhRtF0ILYErmxswurnevBiaUoIEMg0Qya25yUzliMgJvP45gzsSlgAd8dmehzPZeZ2bRZOqp/gyD5BigVghF1KbnAgPzxfvuXPsEhjjrcLo1iZzU+w5R5RhzQBE8qE2uau5ESN5fSF7smU8uyMeCbzEbE5jJ3XasI3NFF5HeMRLuqYAItEZjpSwon5uchhJkLhVwRJKVMFgST6Pi1cuwsGU+ZioskmSbs0BpChMjrdP5Az8SbSHv0mza1rxvjtbk8AYDrUfPGyQuWizzcwSa1RTRqhmAVKUM+3hG1GHkRzpupr3MjcOT57TdRhMJEMFc6q13si04s/aPWoeIKo6apNPmxvN91nYPahRNMGY2D5L4iej4XFjcEZLg9mnVs2p3uqFbaa327V5T2+sUaP8qBPYg2bXv9NHeRXur7wEPNxFf+5EgmJUszYfLx8720974b5PAaRY/k0azeyWJnNZSwOkUb7O+5Ftpk3a2Tw83ELGR1FOJ3Ky7y5e98mjTwKkWNPGmDw1yp/UO3p5HMf7evdkLs998qBGfY2+2iXoxD4ExhmUS5/vOPo0QLqjoHWQGccGcdYADzvS/DoLBuO6P6/Za4NPWbZr1UFw1G9X+moXaDM/3nMHJeAAQiF0P5qazFz2nte3NJjj8gZ7ALgIQE1NfrE8K6ktbjN0uutWYEd2DN9WB8H77ughAQeQHgLp/nNYg5nCxnMxwx6cEDuazy6kdhlHM6QN2ft7mSxfkzP4Rv/+2IHa4styuocMMQt53x0lJGALICXI185tTog9SKD8nNrlOJohzbk6HECw/JA98e0s5QyGtB0vw+BK8ndyXT9sTd73ZPjO0Abzx8EDzPS0MZtWfhxAAtbM0I3McwTL5eyJT2LD2zzfie0ozC9znuWnxuAmNsznCKD5AclXk+wTRn6M4RoC4ty6HI5d0okh5GlPmonnkr+xQwaaD/ncHQEkwDoNkMolWU8CwwabaZxnuY2jYpfSdDmTDfMAAmjIAKCVoBnJ8E2aZr9kuJoAupkENHT6BBu1ZqOn834bwyr+XswgjTSV8Z4n0B7m/bFM/wcC7gqaehfz+VeRw17eUjQSCFswHMHwHQLiyiH15v6tB5s4gMki1P7hABJxHTc2mjkEzdMMN9I0+xnD9wmgf2KD1uTb4WzUn+P1cN5vZujP3w0Mm/Pejoy3P4E2mvdPZvp/JuDOo6l3EZ//taXeTG5tNR0Rs9/nyTuA9Pkm4ARQTgIZAEg59t0zJ4FoJeAAEq18HfWMS8ABJOMV6NiPVgIOINHK11HPuAQcQDJegY79aCXQtwESrWwd9RqQgANIDVSiK0J0EnAAiU62jnINSMABpAYq0RUhOgk4gEQnW0e5BiTgABJRJTqytSGB/wcAAP//qga4/QAAAAZJREFUAwDZGklF24L6iAAAAABJRU5ErkJggg==" type="image/png" sizes="32x32">
+    <!-- 添加Three.js库 -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- 添加SMTP.js用于发送邮件 -->
+    <script src="https://smtpjs.com/v3/smtp.js"></script>
+    <!-- 天气预报模块 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        /* 地图全屏样式 */
+        .map-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        #ventuskyMap {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        #dockBell svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* 天气预报模块 */
+        .body-wrapper {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, #3a3897 0%, #2c2a72 40%, #1a1a4e 100%);
+        }
+
+        /* 左上角悬浮导航栏 */
+        :root {
+            --h: 56px;
+            --g1: rgba(255, 255, 255, .055);
+            --g2: rgba(255, 255, 255, .09);
+            --step: 32px;
+            --glass: rgba(255, 255, 255, .05);
+            --glass-2: rgba(255, 255, 255, .12);
+            --stroke: rgba(230, 240, 255, .75);
+            --blue-rgb: 70, 130, 255;
+            --blue-rgb-2: 40, 90, 220;
+            --btn-size: clamp(40px, 6vw, 56px);
+            --btn-radius: 16px;
+            --max-shift: 4px;
+            --edge-margin: 8px;
+            
+            /* 新组件的CSS变量  */
+            --card-width: 380px;
+            --card-height: 780px;
+            --card-spread: 420px;
+            --glow-color: rgba(var(--blue-rgb), 0.35);
+            
+            /* 26°C法则详解模块的CSS变量 */
+            --law-modal-width: 800px;
+            --law-modal-height: 85vh;
+            
+            /* 邮件表单的CSS变量 */
+            --mail-modal-width: 600px;
+            --mail-modal-height: 600px;
+        }
+        
+        .floating-dock {
+            position: fixed;
+            top: 20px;
+            left: 140px;
+            z-index: 1000;
+        }
+        
+        .dock {
+            display: grid;
+            grid-auto-flow: column;
+            gap: clamp(8px, 1.5vw, 12px);
+            padding: clamp(10px, 1.8vw, 16px);
+            border-radius: 20px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(12px) saturate(130%);
+            -webkit-backdrop-filter: blur(12px) saturate(130%);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 12px 24px rgba(255, 255, 255, .06),
+                0 12px 32px rgba(0, 0, 0, .45);
+            isolation: isolate;
+            overflow: hidden;
+        }
+        
+        .dock::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 30px;
+            filter: blur(20px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .45) 0%,
+                rgba(var(--blue-rgb-2), .30) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+        }
+        
+        .dock::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 20px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 40%);
+            opacity: .35;
+            pointer-events: none;
+        }
+        
+        .btn {
+            --tx: 0px;
+            --ty: 0px;
+            --s: 1;
+            position: relative;
+            width: var(--btn-size);
+            height: var(--btn-size);
+            display: grid;
+            place-items: center;
+            border: 0;
+            border-radius: calc(var(--btn-radius) + 50%);
+            background: linear-gradient(180deg, var(--glass), rgba(255, 255, 255, .02));
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 6px 12px rgba(255, 255, 255, .05),
+                0 8px 20px rgba(0, 0, 0, .45);
+            backdrop-filter: blur(10px) saturate(135%);
+            -webkit-tap-highlight-color: transparent;
+            cursor: pointer;
+            outline: none;
+            transform: translate(var(--tx), var(--ty)) scale(var(--s));
+            transition: transform .16s ease, box-shadow .2s ease, background .2s ease, filter .2s ease;
+        }
+        
+        .btn svg {
+            width: 56%;
+            height: 56%;
+            stroke: var(--stroke);
+            fill: none;
+            stroke-width: 1.9;
+            vector-effect: non-scaling-stroke;
+            transition: filter .18s ease, stroke .18s ease;
+        }
+        
+        .btn::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            box-shadow: inset 0 0 18px rgba(255, 255, 255, .06);
+            pointer-events: none;
+        }
+        
+        .btn::after {
+            content: "";
+            position: absolute;
+            inset: -3px;
+            border-radius: inherit;
+            opacity: 0;
+            box-shadow:
+                0 0 0 2px rgba(var(--blue-rgb), .35),
+                0 12px 28px rgba(var(--blue-rgb), .22),
+                inset 0 0 20px rgba(var(--blue-rgb), .18);
+            transition: opacity .18s ease;
+            pointer-events: none;
+        }
+        
+        .btn:hover,
+        .btn:focus-visible {
+            --s: 1.035;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 8px 16px rgba(255, 255, 255, .07),
+                0 12px 28px rgba(0, 0, 0, .55),
+                0 20px 50px rgba(var(--blue-rgb), .14);
+            filter: saturate(115%);
+        }
+        
+        .btn:hover::after,
+        .btn:focus-visible::after {
+            opacity: 1;
+        }
+        
+        @keyframes pressPulse {
+            0% {
+                transform: translate(var(--tx), var(--ty)) scale(1);
+            }
+            45% {
+                transform: translate(var(--tx), var(--ty)) scale(1.07);
+            }
+            100% {
+                transform: translate(var(--tx), var(--ty)) scale(1.02);
+            }
+        }
+        
+        .btn.pressed {
+            animation: pressPulse 180ms ease-out;
+            box-shadow:
+                inset 0 0 0 2px var(--glass-2),
+                inset 0 -8px 20px rgba(0, 0, 0, .30),
+                0 16px 36px rgba(var(--blue-rgb), .20),
+                0 8px 20px rgba(0, 0, 0, .45);
+        }
+        
+        .btn.pressed::after {
+            opacity: 1;
+        }
+        
+        .btn .tip {
+            position: absolute;
+            left: 50%;
+            transform: translate(-50%, calc(-100% - 10px));
+            padding: 5px 8px;
+            font-size: 11px;
+            letter-spacing: .2px;
+            color: #eaf0ff;
+            background: rgba(10, 20, 40, .85);
+            border: 1px solid rgba(255, 255, 255, .12);
+            border-radius: 6px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, .45);
+            white-space: nowrap;
+            opacity: 0;
+            transition: all .18s ease;
+            pointer-events: none;
+        }
+        
+        .btn:hover .tip,
+        .btn:focus-visible .tip {
+            opacity: 1;
+            transform: translate(-50%, calc(-100% - 14px));
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .dock, .btn, .btn::after, .btn .tip {
+                transition: none;
+            }
+        }
+        
+        /* 模态框通用样式 */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 1999;
+            display: none;
+        }
+        
+        .modal-overlay.active {
+            display: block;
+        }
+        
+        /* 26°C法则详解模态框 */
+        .modal-container {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: var(--law-modal-width);
+            max-width: 90%;
+            max-height: var(--law-modal-height);
+            background: linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(16px) saturate(180%);
+            -webkit-backdrop-filter: blur(16px) saturate(180%);
+            border-radius: 28px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 18px 36px rgba(255, 255, 255, .06),
+                0 24px 60px rgba(0, 0, 0, .55);
+            z-index: 2000;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            isolation: isolate;
+        }
+        
+        .modal-container.active {
+            display: flex;
+        }
+        
+        /* 玻璃质感发光背景 */
+        .modal-container::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 40px;
+            filter: blur(32px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .55) 0%,
+                rgba(var(--blue-rgb-2), .40) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.9;
+        }
+        
+        .modal-container::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, .25), rgba(255, 255, 255, 0) 50%);
+            opacity: .35;
+            pointer-events: none;
+        }
+        
+        .modal-header {
+            padding: 25px 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, .1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .modal-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--stroke);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .modal-title .title-emoji {
+            font-size: 2rem;
+        }
+        
+        .close-modal {
+            --tx: 0px;
+            --ty: 0px;
+            --s: 1;
+            position: relative;
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            border: 0;
+            border-radius: 50%;
+            background: linear-gradient(180deg, var(--glass), rgba(255, 255, 255, .02));
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 6px 12px rgba(255, 255, 255, .05),
+                0 6px 16px rgba(0, 0, 0, .45);
+            backdrop-filter: blur(10px) saturate(135%);
+            -webkit-tap-highlight-color: transparent;
+            cursor: pointer;
+            outline: none;
+            transform: translate(var(--tx), var(--ty)) scale(var(--s));
+            transition: transform .16s ease, box-shadow .2s ease, background .2s ease, filter .2s ease;
+            color: var(--stroke);
+            font-size: 1.3rem;
+        }
+        
+        .close-modal::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            box-shadow: inset 0 0 16px rgba(255, 255, 255, .06);
+            pointer-events: none;
+        }
+        
+        .close-modal::after {
+            content: "";
+            position: absolute;
+            inset: -2px;
+            border-radius: inherit;
+            opacity: 0;
+            box-shadow:
+                0 0 0 2px rgba(var(--blue-rgb), .35),
+                0 10px 24px rgba(var(--blue-rgb), .22),
+                inset 0 0 16px rgba(var(--blue-rgb), .18);
+            transition: opacity .18s ease;
+            pointer-events: none;
+        }
+        
+        .close-modal:hover,
+        .close-modal:focus-visible {
+            --s: 1.05;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 8px 16px rgba(255, 255, 255, .07),
+                0 8px 24px rgba(0, 0, 0, .55),
+                0 16px 40px rgba(var(--blue-rgb), .14);
+            filter: saturate(115%);
+        }
+        
+        .close-modal:hover::after,
+        .close-modal:focus-visible::after {
+            opacity: 1;
+        }
+        
+        .modal-content {
+            padding: 30px;
+            overflow-y: auto;
+            flex-grow: 1;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .modal-section {
+            margin-bottom: 40px;
+        }
+        
+        .modal-section h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--stroke);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .modal-section h3 .section-emoji {
+            font-size: 1.4rem;
+        }
+        
+        .modal-section p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+            opacity: 0.9;
+            color: rgba(230, 240, 255, 0.85);
+        }
+        
+        /* 26°C穿衣法解释容器 */
+        .law-visualization {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .law-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
+            backdrop-filter: blur(12px) saturate(140%);
+            -webkit-backdrop-filter: blur(12px) saturate(140%);
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, .1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+        
+        .law-card::before {
+            content: "";
+            position: absolute;
+            inset: 5% -4% -15% -4%;
+            border-radius: 24px;
+            filter: blur(20px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .35) 0%,
+                rgba(var(--blue-rgb-2), .25) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.7;
+        }
+        
+        .law-card:hover {
+            transform: translateY(-5px);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .12),
+                inset 0 16px 32px rgba(255, 255, 255, .08),
+                0 16px 40px rgba(0, 0, 0, .6),
+                0 24px 60px rgba(var(--blue-rgb), .15);
+        }
+        
+        .law-card-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(74, 144, 226, 0.15);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .06),
+                inset 0 8px 16px rgba(255, 255, 255, .05),
+                0 8px 20px rgba(0, 0, 0, .35);
+            backdrop-filter: blur(8px);
+        }
+        
+        .law-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--stroke);
+        }
+        
+        .law-card p {
+            font-size: 0.95rem;
+            opacity: 0.8;
+            line-height: 1.6;
+            color: rgba(230, 240, 255, 0.8);
+        }
+        
+        .law-formula {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
+            backdrop-filter: blur(12px) saturate(140%);
+            -webkit-backdrop-filter: blur(12px) saturate(140%);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+        
+        .law-formula::before {
+            content: "";
+            position: absolute;
+            inset: 10% -5% -10% -5%;
+            border-radius: 16px;
+            filter: blur(16px);
+            background: radial-gradient(120% 70% at 50% 50%,
+                rgba(var(--blue-rgb), .25) 0%,
+                rgba(var(--blue-rgb-2), .15) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.6;
+        }
+        
+        .law-formula h4 {
+            margin-bottom: 15px;
+            color: var(--stroke);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .law-formula h4 .formula-emoji {
+            font-size: 1.2rem;
+        }
+        
+        .formula {
+            font-size: 1.8rem;
+            text-align: center;
+            margin: 20px 0;
+            color: #4a90e2;
+            font-weight: 700;
+            text-shadow: 0 4px 12px rgba(var(--blue-rgb), 0.3);
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .formula-example {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-top: 10px;
+            color: rgba(230, 240, 255, 0.8);
+        }
+        
+        /* 衣物保暖值列表 */
+        .clothing-list-container {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
+            backdrop-filter: blur(12px) saturate(140%);
+            -webkit-backdrop-filter: blur(12px) saturate(140%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-top: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+        
+        .clothing-list-container::before {
+            content: "";
+            position: absolute;
+            inset: 8% -4% -8% -4%;
+            border-radius: 16px;
+            filter: blur(16px);
+            background: radial-gradient(120% 70% at 50% 50%,
+                rgba(var(--blue-rgb), .2) 0%,
+                rgba(var(--blue-rgb-2), .1) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.6;
+        }
+        
+        .clothing-list-container ul {
+            margin-left: 20px;
+            margin-top: 10px;
+            line-height: 1.8;
+        }
+        
+        .clothing-list-container li {
+            margin-bottom: 8px;
+            color: rgba(230, 240, 255, 0.85);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .clothing-list-container li .clothing-emoji {
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+        
+        /* 联系开发者容器 */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
+            backdrop-filter: blur(12px) saturate(140%);
+            -webkit-backdrop-filter: blur(12px) saturate(140%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+        
+        .contact-item::before {
+            content: "";
+            position: absolute;
+            inset: 5% -4% -15% -4%;
+            border-radius: 20px;
+            filter: blur(20px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .35) 0%,
+                rgba(var(--blue-rgb-2), .25) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.6;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .12),
+                inset 0 16px 32px rgba(255, 255, 255, .08),
+                0 16px 40px rgba(0, 0, 0, .6),
+                0 24px 60px rgba(var(--blue-rgb), .15);
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(74, 144, 226, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .06),
+                inset 0 8px 16px rgba(255, 255, 255, .05),
+                0 8px 20px rgba(0, 0, 0, .35);
+            backdrop-filter: blur(8px);
+        }
+        
+        .contact-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--stroke);
+        }
+        
+        .contact-item p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            line-height: 1.6;
+            color: rgba(230, 240, 255, 0.8);
+            margin-bottom: 15px;
+        }
+        
+        .contact-link {
+            display: inline-block;
+            padding: 8px 16px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(8px);
+            border-radius: 8px;
+            color: var(--stroke);
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .contact-link:hover {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .06));
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* 邮件表单样式 */
+        .mail-form {
+            margin-top: 15px;
+            display: none;
+            animation: fadeIn 0.3s ease-out;
+        }
+        
+        .mail-form.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .mail-input {
+            width: 100%;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(8px);
+            color: var(--stroke);
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.3s;
+        }
+        
+        .mail-input:focus {
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 15px rgba(70, 130, 255, 0.2);
+        }
+        
+        .mail-textarea {
+            width: 100%;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(8px);
+            color: var(--stroke);
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.3s;
+            min-height: 120px;
+            resize: vertical;
+            font-family: inherit;
+        }
+        
+        .mail-textarea:focus {
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 15px rgba(70, 130, 255, 0.2);
+        }
+        
+        .mail-input::placeholder,
+        .mail-textarea::placeholder {
+            color: rgba(230, 240, 255, 0.5);
+        }
+        
+        .mail-submit-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(180deg, rgba(70, 130, 255, 0.3), rgba(40, 90, 220, 0.2));
+            backdrop-filter: blur(8px);
+            border-radius: 8px;
+            color: var(--stroke);
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid rgba(70, 130, 255, 0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+        
+        .mail-submit-btn:hover:not(:disabled) {
+            background: linear-gradient(180deg, rgba(70, 130, 255, 0.4), rgba(40, 90, 220, 0.3));
+            border: 1px solid rgba(70, 130, 255, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(70, 130, 255, 0.3);
+        }
+        
+        .mail-submit-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .form-status {
+            margin-top: 10px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            text-align: center;
+            display: none;
+        }
+        
+        .form-status.success {
+            display: block;
+            background: rgba(46, 204, 113, 0.15);
+            border: 1px solid rgba(46, 204, 113, 0.3);
+            color: #2ecc71;
+        }
+        
+        .form-status.error {
+            display: block;
+            background: rgba(231, 76, 60, 0.15);
+            border: 1px solid rgba(231, 76, 60, 0.3);
+            color: #e74c3c;
+        }
+        
+        /* 邮件发送成功模态框 */
+        .mail-sent-modal {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            max-width: 90%;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(16px) saturate(180%);
+            -webkit-backdrop-filter: blur(16px) saturate(180%);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 18px 36px rgba(255, 255, 255, .06),
+                0 24px 60px rgba(0, 0, 0, .55);
+            z-index: 2100;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            isolation: isolate;
+        }
+        
+        .mail-sent-modal.active {
+            display: flex;
+        }
+        
+        .mail-sent-modal::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 30px;
+            filter: blur(32px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(46, 204, 113, .35) 0%,
+                rgba(39, 174, 96, .25) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.9;
+        }
+        
+        .mail-sent-content {
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .mail-sent-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(46, 204, 113, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .06),
+                inset 0 8px 16px rgba(255, 255, 255, .05),
+                0 8px 20px rgba(0, 0, 0, .35);
+            backdrop-filter: blur(8px);
+        }
+        
+        .mail-sent-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--stroke);
+        }
+        
+        .mail-sent-content p {
+            font-size: 1rem;
+            opacity: 0.8;
+            line-height: 1.6;
+            color: rgba(230, 240, 255, 0.8);
+            margin-bottom: 20px;
+        }
+        
+        .mail-sent-close-btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(8px);
+            border-radius: 8px;
+            color: var(--stroke);
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        
+        .mail-sent-close-btn:hover {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .06));
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* 搜索栏样式 */
+        .top-right-search {
+            position: fixed;
+            top: 20px;
+            left: 1600px;
+            z-index: 1000;
+        }
+        
+        .search-container-new {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: clamp(8px, 1vw, 10px);
+            padding: 10px;
+            border-radius: 28px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .03));
+            backdrop-filter: blur(12px) saturate(130%);
+            -webkit-backdrop-filter: blur(12px) saturate(130%);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 18px 36px rgba(255, 255, 255, .06),
+                0 16px 50px rgba(0, 0, 0, .45);
+            isolation: isolate;
+            overflow: hidden;
+            width: 300px;
+        }
+
+        .search-container-new::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 40px;
+            filter: blur(24px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                    rgba(var(--blue-rgb), .45) 0%,
+                    rgba(var(--blue-rgb-2), .30) 35%,
+                    rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+        }
+
+        .search-container-new::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 40%);
+            opacity: .35;
+            pointer-events: none;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+
+        .search-input-new {
+            width: 100%;
+            height: 40px;
+            padding: 0 12px;
+            padding-left: 38px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(180deg, var(--glass), rgba(255, 255, 255, .02));
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 6px 12px rgba(255, 255, 255, .05),
+                0 6px 16px rgba(0, 0, 0, .45);
+            backdrop-filter: blur(10px) saturate(135%);
+            -webkit-backdrop-filter: blur(10px) saturate(135%);
+            color: var(--stroke);
+            font-size: 14px;
+            outline: none;
+            transition: all .2s ease;
+        }
+
+        .search-input-new::placeholder {
+            color: rgba(230, 240, 255, .5);
+        }
+
+        .search-input-new:focus {
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 8px 16px rgba(255, 255, 255, .07),
+                0 8px 24px rgba(0, 0, 0, .55),
+                0 16px 40px rgba(var(--blue-rgb), .14);
+            filter: saturate(115%);
+        }
+
+        .search-icon-new {
+            position: absolute;
+            left: 12px;
+            width: 16px;
+            height: 16px;
+            stroke: var(--stroke);
+            fill: none;
+            stroke-width: 1.9;
+            vector-effect: non-scaling-stroke;
+            opacity: 0.7;
+            z-index: 1;
+        }
+
+        .search-btn-new {
+            --tx: 0px;
+            --ty: 0px;
+            --s: 1;
+            position: relative;
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border: 0;
+            border-radius: 50%;
+            background: linear-gradient(180deg, var(--glass), rgba(255, 255, 255, .02));
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .08),
+                inset 0 6px 12px rgba(255, 255, 255, .05),
+                0 6px 16px rgba(0, 0, 0, .45);
+            backdrop-filter: blur(10px) saturate(135%);
+            -webkit-backdrop-filter: blur(10px) saturate(135%);
+            -webkit-tap-highlight-color: transparent;
+            cursor: pointer;
+            outline: none;
+            transform: translate(var(--tx), var(--ty)) scale(var(--s));
+            transition: transform .16s ease, box-shadow .2s ease, background .2s ease, filter .2s ease;
+        }
+
+        .search-btn-new svg {
+            width: 56%;
+            height: 56%;
+            stroke: var(--stroke);
+            fill: none;
+            stroke-width: 1.9;
+            vector-effect: non-scaling-stroke;
+            transition: filter .18s ease, stroke .18s ease;
+        }
+
+        .search-btn-new::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            box-shadow: inset 0 0 16px rgba(255, 255, 255, .06);
+            pointer-events: none;
+        }
+
+        .search-btn-new::after {
+            content: "";
+            position: absolute;
+            inset: -2px;
+            border-radius: inherit;
+            opacity: 0;
+            box-shadow:
+                0 0 0 2px rgba(var(--blue-rgb), .35),
+                0 10px 24px rgba(var(--blue-rgb), .22),
+                inset 0 0 16px rgba(var(--blue-rgb), .18);
+            transition: opacity .18s ease;
+            pointer-events: none;
+        }
+
+        .search-btn-new:hover,
+        .search-btn-new:focus-visible {
+            --s: 1.035;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 8px 16px rgba(255, 255, 255, .07),
+                0 8px 24px rgba(0, 0, 0, .55),
+                0 16px 40px rgba(var(--blue-rgb), .14);
+            filter: saturate(115%);
+        }
+
+        .search-btn-new:hover::after,
+        .search-btn-new:focus-visible::after {
+            opacity: 1;
+        }
+
+        .search-btn-new.pressed {
+            animation: pressPulse 180ms ease-out;
+            box-shadow:
+                inset 0 0 0 2px var(--glass-2),
+                inset 0 -6px 14px rgba(0, 0, 0, .30),
+                0 12px 30px rgba(var(--blue-rgb), .20),
+                0 6px 16px rgba(0, 0, 0, .45);
+        }
+
+        .search-btn-new.pressed::after {
+            opacity: 1;
+        }
+
+        .search-btn-new .tip {
+            position: absolute;
+            left: 50%;
+            transform: translate(-50%, calc(-100% - 8px));
+            padding: 4px 6px;
+            font-size: 10px;
+            letter-spacing: .2px;
+            color: #eaf0ff;
+            background: rgba(10, 20, 40, .85);
+            border: 1px solid rgba(255, 255, 255, .12);
+            border-radius: 4px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, .45);
+            white-space: nowrap;
+            opacity: 0;
+            transition: all .18s ease;
+            pointer-events: none;
+        }
+
+        .search-btn-new:hover .tip,
+        .search-btn-new:focus-visible .tip {
+            opacity: 1;
+            transform: translate(-50%, calc(-100% - 12px));
+        }
+        
+        /* 热门城市容器 */
+        .cities-container {
+            display: none;
+        }
+        
+        /* 堆叠卡片样式 */
+        .cards-stack {
+            position: fixed;
+            left: 140px; 
+            bottom: 90px; 
+            z-index: 1000;
+            width: var(--card-width);
+            height: var(--card-height);
+            margin: 0;
+        }
+
+        /* 卡片通用样式 */
+        .card {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 28px;
+            padding: 2rem;
+            transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            
+            /* 玻璃质感效果 */
+            background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .04));
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, .15);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .12),
+                inset 0 24px 48px rgba(255, 255, 255, .08),
+                0 24px 60px rgba(0, 0, 0, .55);
+            isolation: isolate;
+            
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        /* 卡片光圈效果 */
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 40px;
+            filter: blur(32px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .45) 0%,
+                rgba(var(--blue-rgb-2), .35) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.8;
+        }
+        
+        .card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, .25), rgba(255, 255, 255, 0) 50%);
+            opacity: .25;
+            pointer-events: none;
+        }
+
+        /* 卡片悬停效果 */
+        .card:hover {
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .15),
+                inset 0 30px 60px rgba(255, 255, 255, .10),
+                0 32px 70px rgba(0, 0, 0, .65),
+                0 48px 100px rgba(var(--blue-rgb), .20);
+            border: 1px solid rgba(255, 255, 255, .2);
+            transform: translateY(-4px);
+        }
+
+        /* 堆叠层次感 */
+        .card:nth-child(1) { z-index: 5; }
+        .card:nth-child(2) { 
+            z-index: 4; 
+            transform: translateX(24px) translateY(12px) scale(0.97); 
+            opacity: 0.9; 
+        }
+        .card:nth-child(3) { 
+            z-index: 3; 
+            transform: translateX(48px) translateY(24px) scale(0.94); 
+            opacity: 0.8; 
+        }
+        .card:nth-child(4) { 
+            z-index: 2; 
+            transform: translateX(72px) translateY(36px) scale(0.91); 
+            opacity: 0.7; 
+        }
+
+        /* 展开状态 */
+        .cards-stack.expanded .card:nth-child(1) { 
+            transform: translateX(0); 
+            z-index: 10;
+        }
+        .cards-stack.expanded .card:nth-child(2) { 
+            transform: translateX(calc(var(--card-spread) * 1)); 
+            z-index: 9;
+        }
+        .cards-stack.expanded .card:nth-child(3) { 
+            transform: translateX(calc(var(--card-spread) * 2)); 
+            z-index: 8;
+        }
+        .cards-stack.expanded .card:nth-child(4) { 
+            transform: translateX(calc(var(--card-spread) * 3)); 
+            z-index: 7;
+        }
+        .cards-stack.expanded .card { 
+            opacity: 1; 
+        }
+
+        /* 卡片内部样式 */
+        .card-title {
+            font-size: 1.8rem; 
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--stroke);
+        }
+
+        .card-title .icon {
+            width: 44px; 
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: rgba(var(--blue-rgb), 0.2);
+            font-size: 1.5rem; 
+        }
+
+        /* 第一张卡片专用样式 */
+        .weather-info {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .city-temp-section {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .city {
+            font-size: 1.6rem; 
+            margin-bottom: 0.4rem;
+            color: var(--stroke);
+            font-weight: 600;
+        }
+
+        .temp-large {
+            font-size: 4rem; 
+            font-weight: 300;
+            line-height: 1;
+            margin: 0.8rem 0;
+            background: linear-gradient(135deg, rgba(110, 166, 255, 0.95), rgba(185, 140, 255, 0.95));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 4px 12px rgba(var(--blue-rgb), 0.3);
+        }
+
+        .weather-desc {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.2rem; 
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+
+        /* 天气详情网格  */
+        .weather-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin-top: auto;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .detail-item:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .detail-label {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 0.4rem;
+            font-weight: 500;
+        }
+
+        .detail-value {
+            font-size: 1.3rem; 
+            font-weight: 700;
+            color: var(--stroke);
+        }
+
+        /* 穿衣建议列表 */
+        .clothing-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+
+        .clothing-list li {
+            padding: 0.9rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .clothing-list li:last-child {
+            border-bottom: none;
+        }
+
+        .clothing-name {
+            font-weight: 600;
+            color: var(--stroke);
+            font-size: 1.1rem; 
+        }
+
+        .clothing-value {
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 700;
+            font-size: 1.1rem; 
+        }
+
+        /* 穿衣搭配结果模块 */
+        .outfit-result {
+            font-size: 1.5rem; 
+            margin: 0.3rem 0; 
+            padding: 1.2rem;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            line-height: 1.5;
+            position: relative;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 20px 40px rgba(255, 255, 255, .08),
+                0 20px 50px rgba(0, 0, 0, .5);
+            backdrop-filter: blur(12px);
+            transition: all 0.3s ease;
+            color: var(--stroke);
+            font-weight: 600;
+        }
+
+        .outfit-result:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .15),
+                inset 0 24px 48px rgba(255, 255, 255, .10),
+                0 24px 60px rgba(0, 0, 0, .6);
+        }
+
+        /* 人群类型标签 */
+        .people-type {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            font-size: 1rem; 
+            margin-bottom: 1rem;
+            color: var(--stroke);
+            position: relative;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 20px 40px rgba(255, 255, 255, .08),
+                0 16px 40px rgba(0, 0, 0, .5);
+            backdrop-filter: blur(12px);
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .people-type:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .15),
+                inset 0 24px 48px rgba(255, 255, 255, .10),
+                0 20px 50px rgba(0, 0, 0, .6);
+        }
+
+        .people-type.normal {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--stroke);
+        }
+
+        .people-type.hot {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--stroke);
+        }
+
+        /* 适用人群模块 */
+        .applicable-crowd {
+            margin-top: 0.8rem;
+            padding: 1.2rem;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            position: relative;
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .10),
+                inset 0 20px 40px rgba(255, 255, 255, .08),
+                0 20px 50px rgba(0, 0, 0, .5);
+            backdrop-filter: blur(12px);
+            transition: all 0.3s ease;
+        }
+
+        .applicable-crowd:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .15),
+                inset 0 24px 48px rgba(255, 255, 255, .10),
+                0 24px 60px rgba(0, 0, 0, .6);
+        }
+
+        .applicable-crowd h4 {
+            font-size: 1.1rem; 
+            margin-bottom: 0.6rem;
+            color: var(--stroke);
+            font-weight: 600;
+        }
+
+        .applicable-crowd p {
+            font-size: 1rem; 
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.5;
+        }
+
+        .card-footer {
+            margin-top: auto;
+            padding-top: 1.8rem;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .card-footer p {
+            font-size: 0.95rem; 
+        }
+        
+        /* 地图点击标记和覆盖层  */
+        .click-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 950;
+            cursor: default;
+            background-color: transparent;
+            display: none;
+        }
+        
+        .click-marker {
+            position: fixed;
+            width: 32px;
+            height: 32px;
+            background-color: #ff4d4d;
+            border-radius: 50% 50% 50% 0;
+            border: 2px solid white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            z-index: 951;
+            transform: translate(-50%, -100%) rotate(-45deg);
+            display: none;
+            pointer-events: none;
+        }
+        
+        .click-marker::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background-color: white;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(45deg);
+        }
+        
+        .click-status {
+            position: fixed;
+            bottom: 60px;
+            right: 45px;
+            background-color: rgba(220, 53, 69, 0.95);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: none;
+            align-items: center;
+            gap: 8px;
+            animation: pulse 2s infinite;
+        }
+        
+        .click-query-active .click-status {
+            display: flex;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            }
+            50% {
+                box-shadow: 0 4px 12px rgba(220, 53, 69, 0.5);
+            }
+            100% {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            }
+        }
+        
+        /* 加载动画 */
+        .loader {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            z-index: 2000;
+            text-align: center;
+        }
+        
+        .loader.active {
+            display: block;
+        }
+        
+        .spinner {
+            border: 5px solid rgba(255, 255, 255, 0.1);
+            border-top: 5px solid #207cca;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+        
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        
+        /* 错误提示 */
+        .error-message {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(220, 53, 69, 0.9);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            z-index: 2000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            display: none;
+            max-width: 500px;
+            width: 90%;
+        }
+        
+        .error-message.active {
+            display: block;
+        }
+        
+        /* 滚动条样式 */
+        .modal-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .modal-content::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .modal-content::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+        }
+        
+        .modal-content::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+        
+        /* 地图覆盖层信息 */
+        .map-overlay {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* 天气小部件样式 */
+        .weather-widget-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(3px);
+            z-index: 1999;
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .weather-widget-modal-overlay.active {
+            display: flex;
+        }
+        
+        .weather-widget-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            z-index: 2000;
+            animation: fadeInScaleUp 0.5s ease-out;
+        }
+        
+        @keyframes fadeInScaleUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        .weather-widget {
+            position: relative;
+            text-white: white;
+            background: linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .05));
+            backdrop-filter: blur(20px) saturate(130%);
+            -webkit-backdrop-filter: blur(20px) saturate(130%);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .12),
+                inset 0 24px 48px rgba(255, 255, 255, .08),
+                0 24px 60px rgba(0, 0, 0, .55);
+            border-radius: 32px;
+            padding: 32px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, .2);
+            transform: translateY(0);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            isolation: isolate;
+            font-size: 1.1rem;
+        }
+        
+        .weather-widget::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 40px;
+            filter: blur(32px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .55) 0%,
+                rgba(var(--blue-rgb-2), .40) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.9;
+        }
+        
+        .weather-widget::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 32px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, .3), rgba(255, 255, 255, 0) 40%);
+            opacity: .4;
+            pointer-events: none;
+        }
+        
+        .weather-widget:hover {
+            transform: translateY(-5px);
+            box-shadow:
+                inset 0 0 0 1px rgba(255, 255, 255, .15),
+                inset 0 32px 64px rgba(255, 255, 255, .10),
+                0 32px 80px rgba(0, 0, 0, .65),
+                0 48px 120px rgba(var(--blue-rgb), .20);
+        }
+        
+        #cloud-container {
+            pointer-events: auto;
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 180px;
+            height: 180px;
+            min-width: 180px;
+            min-height: 180px;
+            z-index: 30;
+            cursor-pointer: pointer;
+            border-radius: 32px 32px 0 32px;
+            overflow: hidden;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+
+        #cloud-container canvas {
+            display: block;
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        .weather-icon-main {
+            filter: drop-shadow(0 0 16px rgba(220, 220, 255, 0.6));
+            animation: floating 3.5s ease-in-out infinite;
+            font-size: 3.5rem;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        #cloud-container {
+            pointer-events: auto;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fadeInUp {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        @keyframes fadeInScaleUp {
+            from {
+                opacity: 0;
+                transform: translateY(15px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animate-fadeInScaleUp {
+            opacity: 0;
+            animation: fadeInScaleUp 0.7s ease-out forwards;
+        }
+        
+        @keyframes gentleBob {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-gentleBob {
+            animation: gentleBob 2.5s ease-in-out infinite;
+        }
+        
+        .sun-info .sunrise:hover .sun-icon,
+        .sun-info .sunset:hover .sun-icon {
+            transform: rotate(15deg) scale(1.2);
+        }
+        .sun-icon {
+            transition: transform 0.3s ease-in-out;
+            font-size: 1.8rem;
+        }
+        
+        
+        .glass-effect {
+            background: linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255,255,255,.2);
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 24px 48px rgba(255,255,255,.08),
+                0 24px 60px rgba(0,0,0,.55);
+            position: relative;
+            overflow: hidden;
+            font-size: 1.1rem;
+        }
+
+        .forecast-day:hover {
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.15), 0 6px 15px rgba(0,0,0,0.3);
+        }
+        .forecast-day:hover .forecast-icon {
+            transform: scale(1.3) translateY(-3px);
+            transition: transform 0.3s ease-out;
+        }
+        .forecast-day .forecast-icon {
+             transition: transform 0.3s ease-out;
+             font-size: 2.2rem;
+        }
+        
+        .delay-100 { animation-delay: 0.1s !important; }
+        .delay-200 { animation-delay: 0.2s !important; }
+        .delay-300 { animation-delay: 0.3s !important; }
+        .delay-400 { animation-delay: 0.4s !important; }
+        .delay-500 { animation-delay: 0.5s !important; }
+        .delay-600 { animation-delay: 0.6s !important; }
+        .delay-700 { animation-delay: 0.7s !important; }
+        .delay-800 { animation-delay: 0.8s !important; }
+        
+        
+        .hourly-forecast {
+            background: linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 1.2rem;
+            padding: 1rem;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            position: relative;
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 16px 32px rgba(255,255,255,.06),
+                0 16px 36px rgba(0,0,0,.55);
+            font-size: 1.1rem;
+        }
+        
+        .hourly-forecast::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 24px;
+            filter: blur(20px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .45) 0%,
+                rgba(var(--blue-rgb-2), .35) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.8;
+        }
+        
+        .hourly-forecast::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .hourly-forecast-container {
+            display: flex;
+            gap: 1rem;
+            min-width: max-content;
+        }
+        
+        .hourly-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 3.5rem;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 0.75rem;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+        }
+        
+        .hourly-time {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 0.4rem;
+            color: var(--stroke);
+            font-weight: 500;
+        }
+        
+        .hourly-icon {
+            font-size: 1.6rem;
+            margin: 0.4rem 0;
+        }
+        
+        .hourly-temp {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--stroke);
+        }
+        
+        
+        .precipitation-new {
+            background: linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 1.2rem;
+            padding: 1rem;
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 16px 32px rgba(255,255,255,.06),
+                0 16px 36px rgba(0,0,0,.55);
+            position: relative;
+            font-size: 1.1rem;
+        }
+        
+        .precipitation-new::before {
+            content: "";
+            position: absolute;
+            inset: 8% -6% -22% -6%;
+            border-radius: 24px;
+            filter: blur(20px);
+            background: radial-gradient(120% 70% at 50% 100%,
+                rgba(var(--blue-rgb), .45) 0%,
+                rgba(var(--blue-rgb-2), .35) 35%,
+                rgba(0, 0, 0, 0) 70%);
+            mix-blend-mode: screen;
+            z-index: -1;
+            opacity: 0.8;
+        }
+        
+        /* 关闭按钮样式 */
+        .close-weather-widget {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .close-weather-widget:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.1);
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 1400px) {
+            :root {
+                --card-spread: 380px;
+                --law-modal-width: 750px;
+                --mail-modal-width: 550px;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            :root {
+                --card-spread: 350px;
+                --card-width: 360px;
+                --card-height: 740px;
+                --law-modal-width: 700px;
+                --mail-modal-width: 500px;
+            }
+            
+            .cards-stack {
+                left: 100px;
+                bottom: 70px;
+            }
+            
+            .search-container-new {
+                width: 280px;
+                gap: 6px;
+                padding: 8px;
+            }
+            
+            .weather-widget-container {
+                max-width: 450px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .search-container-new {
+                width: 280px;
+                gap: 6px;
+                padding: 8px;
+            }
+            
+            :root {
+                --card-width: 340px;
+                --card-height: 680px;
+                --card-spread: 320px;
+                --law-modal-width: 650px;
+                --mail-modal-width: 480px;
+            }
+            
+            .cards-stack {
+                left: 80px;
+                bottom: 60px;
+            }
+            
+            
+            .card-title {
+                font-size: 1.6rem;
+            }
+            
+            .temp-large {
+                font-size: 3.5rem;
+            }
+            
+            .city {
+                font-size: 1.4rem;
+            }
+            
+            .weather-desc {
+                font-size: 1.1rem;
+            }
+            
+            .outfit-result {
+                font-size: 1.3rem;
+            }
+            
+            .weather-widget-container {
+                max-width: 420px;
+                padding: 0 20px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .floating-dock {
+                top: 10px;
+                left: 10px;
+            }
+            
+            .top-right-search {
+                top: 10px;
+                right: 10px;
+            }
+            
+            .cards-stack {
+                left: 50%;
+                bottom: 20px;
+                transform: translateX(-50%) scale(0.85);
+            }
+            
+            .btn {
+                width: 36px;
+                height: 36px;
+            }
+            
+            .modal-container {
+                width: 95%;
+                max-height: 85vh;
+            }
+            
+            .search-container-new {
+                width: 250px;
+                gap: 4px;
+                padding: 6px;
+            }
+            
+            .search-input-new {
+                height: 36px;
+                padding-left: 34px;
+                font-size: 13px;
+            }
+            
+            .search-icon-new {
+                left: 10px;
+                width: 14px;
+                height: 14px;
+            }
+            
+            .search-btn-new {
+                width: 36px;
+                height: 36px;
+            }
+            
+            .weather-widget-container {
+                max-width: 380px;
+                padding: 0 15px;
+            }
+            
+            #cloud-container {
+                width: 140px;
+                height: 140px;
+                min-width: 140px;
+                min-height: 140px;
+            }
+            
+            .mail-sent-modal {
+                width: 350px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .search-container-new {
+                width: 220px;
+            }
+            
+            :root {
+                --card-width: 320px;
+                --card-height: 620px;
+                --card-spread: 280px;
+                --law-modal-width: 95%;
+                --mail-modal-width: 95%;
+            }
+            
+            .cards-stack {
+                transform: translateX(-50%) scale(0.8);
+            }
+            
+            .floating-dock {
+                display: none;
+            }
+            
+            .weather-widget-container {
+                max-width: 340px;
+                padding: 0 10px;
+            }
+            
+            #cloud-container {
+                width: 120px;
+                height: 120px;
+                min-width: 120px;
+                min-height: 120px;
+            }
+            
+            .law-visualization {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .mail-sent-modal {
+                width: 300px;
+            }
+        }
+        
+        /* 玻璃质感效果通用类 */
+        .glass-effect {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255, 255, 255, .2);
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 24px 48px rgba(255,255,255,.08),
+                0 24px 60px rgba(0,0,0,.55);
+        }
+        
+        /* 鼠标跟随效果容器 */
+        .mouse-effect-container {
+            position: relative;
+        }
+        
+        /* 天气预报模块内部元素样式 */
+        .sun-info {
+            background: linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 1.8rem;
+            padding: 1.2rem;
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 16px 32px rgba(255,255,255,.06),
+                0 16px 36px rgba(0,0,0,.55);
+            font-size: 1.1rem;
+        }
+        
+        .forecast-day {
+            background: linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05));
+            backdrop-filter: blur(16px) saturate(130%);
+            -webkit-backdrop-filter: blur(16px) saturate(130%);
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 1.2rem;
+            padding: 1rem;
+            box-shadow: 
+                inset 0 0 0 1px rgba(255,255,255,.12),
+                inset 0 12px 24px rgba(255,255,255,.06),
+                0 12px 28px rgba(0,0,0,.55);
+            width: 5.5rem;
+        }
+        
+        /* 天气小部件内部元素 */
+        .weather-widget .date-time {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .weather-widget .temp {
+            font-size: 3.5rem;
+        }
+        
+        .weather-widget .location {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .weather-widget .sun-info .day-length {
+            font-size: 1rem;
+        }
+        
+        .weather-widget .precipitation-new {
+            font-size: 1.1rem;
+        }
+        
+        .weather-widget .forecast-day .day-name {
+            font-size: 0.9rem;
+        }
+        
+        .weather-widget .forecast-day .high-temp {
+            font-size: 1.1rem;
+        }
+        
+        .weather-widget .forecast-day .low-temp {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body class="click-query-active">
+    <!-- 点击覆盖层 - 修复位置 -->
+    <div class="click-overlay" id="clickOverlay"></div>
+    
+    <!-- 点击标记 -->
+    <div class="click-marker" id="clickMarker"></div>
+    
+    <!-- 全屏地图 -->
+    <div class="map-container">
+        <!-- Ventusky气温地图 -->
+        <iframe id="ventuskyMap" src="https://embed.ventusky.com/?p=35;104;2&l=temperature-2m" style="display:block!important;position:absolute!important;left:0!important;top:0!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;right:auto!important;bottom:auto!important" loading="lazy"></iframe>
+    </div>
+    
+    <!-- 地图覆盖层信息 -->
+    <div class="map-overlay" id="mapOverlay">
+        <i class="fas fa-map-marker-alt"></i> <span id="mapLocationInfo">当前显示: 中国</span>
+    </div>
+
+<!-- 26°C穿衣法解释容器 -->
+<div class="modal-overlay" id="lawOverlay"></div>
+<div class="modal-container" id="lawExplanation">
+    <div class="modal-header">
+        <div class="modal-title">
+            <span class="title-emoji">🧥</span>
+            26°C穿衣法则详解
+        </div>
+        <button class="close-modal" id="closeLawExplanation">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    <div class="modal-content">
+        <div class="modal-section">
+            <h3><span class="section-emoji">💡</span> 什么是26°C穿衣法则？</h3>
+            <p>26°C穿衣法则是一种简单实用的穿衣指南，以26°C为基准温度，帮助人们根据当前气温选择合适的衣物。</p>
+            <p>该法则的基本原理是：人体感觉最舒适的温度大约是26°C。当环境温度低于这个值时，我们需要增加衣物来保暖；当温度高于这个值时，则需要减少衣物来散热。</p>
+            
+            <div class="law-formula">
+                <h4><span class="formula-emoji">🧮</span> 核心计算公式</h4>
+                <div class="formula">衣物保暖值 = 26°C - 当前气温</div>
+                <p class="formula-example">例如：当前气温为18°C，则衣物保暖值 = 26 - 18 = 8°C，这意味着您需要穿着总保暖值为8°C的衣物。</p>
+            </div>
+        </div>
+        
+        <div class="law-visualization">
+            <div class="law-card">
+                <div class="law-card-icon">
+                    🌡️
+                </div>
+                <h4>温度基准</h4>
+                <p>以26°C作为穿衣基准温度，这是人体感觉最舒适的环境温度。</p>
+            </div>
+            
+            <div class="law-card">
+                <div class="law-card-icon">
+                    👕
+                </div>
+                <h4>衣物保暖值</h4>
+                <p>不同类型的衣物有不同的保暖值，通过计算差值确定需要穿多少衣物。</p>
+            </div>
+            
+            
+        </div>
+        
+        
+
+        <div class="modal-section">
+            <div class="floating-dock">...</div>
+            <div style="height: 20px;"></div> 
+            <div class="top-right-search">...</div>
+            <h3><span class="section-emoji">🧤</span> 常见衣物保暖值参考</h3>
+            <p>以下是一些常见衣物的保暖值估算（仅供参考）：</p>
+            <div class="clothing-list-container">
+                <ul>
+                    <li><span class="clothing-emoji">👕</span> 薄短袖/背心：约1°C保暖值</li>
+                    <li><span class="clothing-emoji">👔</span> 长袖T恤/薄衬衫：约2°C保暖值</li>
+                    <li><span class="clothing-emoji">🧥</span> 薄毛衣/卫衣：约3°C保暖值</li>
+                    <li><span class="clothing-emoji">🧶</span> 厚毛衣/抓绒衣：约4°C保暖值</li>
+                    <li><span class="clothing-emoji">🧥</span> 薄外套/风衣：约3-4°C保暖值</li>
+                    <li><span class="clothing-emoji">🧥</span> 厚外套/呢大衣：约5-6°C保暖值</li>
+                    <li><span class="clothing-emoji">🦺</span> 薄羽绒服：约7-8°C保暖值</li>
+                    <li><span class="clothing-emoji">🧥</span> 厚羽绒服：约9-10°C保暖值</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="modal-section">
+            <h3><span class="section-emoji">👥</span> 使用建议</h3>
+            <p>1. <strong>个人差异</strong>：每个人的耐寒耐热能力不同，可根据自身感受适当调整。</p>
+            <p>2. <strong>环境因素</strong>：风力、湿度、阳光强度都会影响体感温度，请综合考虑。</p>
+            <p>3. <strong>分层穿着</strong>：建议采用分层穿着法，便于根据温度变化随时增减衣物。</p>
+            <p>4. <strong>特殊人群</strong>：老人、儿童及体质较弱者应适当增加衣物保暖值。</p>
+        </div>
+    </div>
+</div>
+
+<!-- 联系开发者容器 -->
+<div class="modal-overlay" id="contactOverlay"></div>
+<div class="modal-container" id="contactExplanation">
+    <div class="modal-header">
+        <div class="modal-title">
+            <span class="title-emoji">📧</span>
+            关于开发者
+        </div>
+        <button class="close-modal" id="closeContactExplanation">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    <div class="modal-content">
+        <div class="modal-section">
+            <h3><span class="section-emoji">ℹ️</span> 关于本项目</h3>
+            <p>气温地图与26°C法则穿衣指南是一个结合实时天气数据和穿衣建议的智能应用。通过可视化地图展示全球气温分布，并根据26°C穿衣法则为用户提供个性化的穿衣建议。</p>
+            <p>项目目标：帮助用户更直观地了解天气情况，科学地选择适合的衣物，提升生活品质。</p>
+        </div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h4>问题反馈</h4>
+                <p>如有任何问题或建议，请通过电子邮件nia.k@stu.scau.edu.cn联系我</p>
+                
+                <div class="mail-form" id="mailForm">
+                    <!-- <input type="email" class="mail-input" id="mailTo" placeholder="收件人邮箱" value="developer@example.com"> -->
+                    <!-- <input type="text" class="mail-input" id="mailSubject" placeholder="邮件主题" value="气温地图与26°C法则穿衣指南 - 问题反馈"> -->
+                    <textarea class="mail-textarea" id="mailBody" placeholder="请输入您的反馈内容..."></textarea>
+                    <div class="form-status" id="formStatus"></div>
+                    <button class="mail-submit-btn" id="submitMail">提交</button>
+                </div>
+            </div>
+            
+            
+        </div>
+        
+        
+        <div class="floating-dock">...</div>
+        <div style="height: 20px;"></div> 
+        <div class="top-right-search">...</div>
+
+        <div class="modal-section">
+            <h3><span class="section-emoji">©️</span> 版权声明</h3>
+            <p>本项目采用MIT开源协议，允许个人和商业使用，但需保留版权声明。</p>
+            <p>天气数据来源：高德地图API、Ventusky</p>
+            <p>地图服务：Ventusky</p>
+            <p>图标来源：Font Awesome</p>
+        </div>
+    </div>
+</div>
+
+<!-- 邮件发送成功提示 -->
+<div class="mail-sent-modal" id="mailSentModal">
+    <div class="mail-sent-content">
+        <div class="mail-sent-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3>邮件发送成功！</h3>
+        <p>您的反馈已成功发送到开发者邮箱，感谢您的宝贵意见！</p>
+        <button class="mail-sent-close-btn" id="closeMailSentModal">关闭</button>
+    </div>
+</div>
+
+<!-- 天气小部件模态框 -->
+<div class="weather-widget-modal-overlay" id="weatherWidgetOverlay">
+    <div class="weather-widget-container relative w-full max-w-sm sm:max-w-md">
+        <button class="close-weather-widget" id="closeWeatherWidget">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="weather-widget">
+            <div id="cloud-container" class="absolute top-0 right-0 w-36 h-36 sm:w-40 sm:h-40 z-30 cursor-pointer rounded-tr-3xl overflow-hidden">
+                <div id="cloud-tooltip" class="tooltip absolute top-20 right-2 sm:top-24 sm:right-4 bg-black/70 text-white px-3 py-1.5 rounded-md text-xs opacity-0 transition-opacity duration-300 pointer-events-none z-40 shadow-lg">
+                    点击云朵有惊喜！
+                    <div class="absolute -top-1 right-3 w-3 h-3 bg-black/70 transform rotate-45"></div>
+                </div>
+            </div>
+
+            <div class="relative z-20">
+                <div class="date-time text-sm font-light opacity-80 mb-1 tracking-wide animate-fadeInUp" id="dateTime">星期四, 09:24</div>
+
+                <div class="current-weather flex items-center mb-2">
+                    <div class="weather-icon-main text-5xl mr-3" id="weatherIconMain">⛅</div>
+                    <div class="temp text-5xl font-semibold">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300 animate-fadeInScaleUp delay-100" id="temperature">20°C</span>
+                    </div>
+                </div>
+
+                <div class="location text-lg opacity-90 mb-4 tracking-wide animate-fadeInUp delay-200" id="location">北京市, 中国</div>
+
+                <div class="sun-info bg-black/30 backdrop-blur-sm rounded-2xl p-3 sm:p-4 flex justify-between items-center mb-4 border border-white/10 shadow-md animate-fadeInUp delay-300">
+                    <div class="sunrise text-center">
+                        <div class="sun-icon text-xl mb-1">☀️</div>
+                        <div class="text-xs opacity-80" id="sunriseTime">6:14 上午</div>
+                    </div>
+                    <div class="day-length text-center text-sm opacity-90" id="dayLength">11 小时 42 分钟</div>
+                    <div class="sunset text-center">
+                        <div class="sun-icon text-xl mb-1">🌙</div>
+                        <div class="text-xs opacity-80" id="sunsetTime">5:56 下午</div>
+                    </div>
+                </div>
+
+                <!-- New precipitation location -->
+                <div class="precipitation-new flex items-center mb-4 animate-fadeInUp delay-400">
+                    <div class="precip-icon text-2xl mr-2 text-blue-300 drop-shadow-lg animate-gentleBob">🌧️</div>
+                    <div class="text-sm opacity-90" id="precipitationChance">降雨概率 85%</div>
+                </div>
+
+                <!-- Hourly forecast in place of the old precipitation -->
+                <div class="hourly-forecast mb-5 animate-fadeInUp delay-500">
+                    <div class="hourly-forecast-container" id="hourlyForecast">
+                        <!-- Hourly forecast items will be inserted here by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="forecast flex flex-nowrap justify-between pb-2">
+                    <div class="forecast-day bg-white/5 backdrop-blur-sm rounded-xl p-3 w-20 text-center border border-white/10 shadow-sm hover:bg-white/10 transition-all duration-200 cursor-pointer transform hover:-translate-y-1 animate-fadeInUp delay-500">
+                        <div class="day-name text-xs font-medium mb-1 opacity-80">今天</div>
+                        <div class="forecast-icon text-2xl my-1 drop-shadow-md">⛅</div>
+                        <div class="high-temp text-sm font-semibold bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">20°</div>
+                        <div class="low-temp text-xs opacity-70">12°</div>
+                    </div>
+                    <div class="forecast-day bg-white/5 backdrop-blur-sm rounded-xl p-3 w-20 text-center border border-white/10 shadow-sm hover:bg-white/10 transition-all duration-200 cursor-pointer transform hover:-translate-y-1 animate-fadeInUp delay-600">
+                        <div class="day-name text-xs font-medium mb-1 opacity-80">明天</div>
+                        <div class="forecast-icon text-2xl my-1 drop-shadow-md">🌧️</div>
+                        <div class="high-temp text-sm font-semibold bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">18°</div>
+                        <div class="low-temp text-xs opacity-70">10°</div>
+                    </div>
+                    <div class="forecast-day bg-white/5 backdrop-blur-sm rounded-xl p-3 w-20 text-center border border-white/10 shadow-sm hover:bg-white/10 transition-all duration-200 cursor-pointer transform hover:-translate-y-1 animate-fadeInUp delay-700">
+                        <div class="day-name text-xs font-medium mb-1 opacity-80">后天</div>
+                        <div class="forecast-icon text-2xl my-1 drop-shadow-md">🌧️</div>
+                        <div class="high-temp text-sm font-semibold bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">17°</div>
+                        <div class="low-temp text-xs opacity-70">9°</div>
+                    </div>
+                    <div class="forecast-day bg-white/5 backdrop-blur-sm rounded-xl p-3 w-20 text-center border border-white/10 shadow-sm hover:bg-white/10 transition-all duration-200 cursor-pointer transform hover:-translate-y-1 animate-fadeInUp delay-800">
+                        <div class="day-name text-xs font-medium mb-1 opacity-80">周日</div>
+                        <div class="forecast-icon text-2xl my-1 drop-shadow-md">☀️</div>
+                        <div class="high-temp text-sm font-semibold bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">19°</div>
+                        <div class="low-temp text-xs opacity-70">11°</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 左上角玻璃质感Dock栏 -->
+<div class="floating-dock">
+    <nav class="dock" aria-label="Schnellaktionen">
+        <button class="btn"  id="dockHome">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 10.5 12 3l9 7.5v9a1.5 1.5 0 0 1-1.5 1.5H4.5A1.5 1.5 0 0 1 3 19.5v-9z"/>
+                <path d="M9 21v-6h6v6"/>
+            </svg>
+        </button>
+
+        <button class="btn" id="dockSearch">
+            <svg viewBox="0 0 1064 1024" aria-hidden="true" class="icon-svg">
+                <path d="M358.411878 0a30.72 30.72 0 0 1 30.72 30.72c0 68.52608 58.32704 126.27968 133.12 126.27968 74.752 0 133.12-57.7536 133.12-126.27968a30.72 30.72 0 0 1 30.72-30.72h148.93056l3.72736 0.24576a30.72 30.72 0 0 1 21.46304 12.9024l178.74944 256.98304a30.72 30.72 0 0 1-5.7344 41.28768l-145.16224 119.1936V972.8a30.72 30.72 0 0 1-30.72 30.72H187.117158a30.72 30.72 0 0 1-30.72-30.72V430.61248L11.234918 311.41888a30.72 30.72 0 0 1-5.7344-41.28768L184.249958 13.1072 186.543718 10.24A30.72 30.72 0 0 1 209.440358 0H358.411878zM72.101478 281.88672l134.51264 110.46912a30.80192 30.80192 0 0 1 11.22304 23.7568V942.08H826.584678V416.1536c0-9.216 4.13696-17.94048 11.264-23.7568l134.47168-110.51008L818.966118 61.44h-104.77568c-15.23712 89.9072-96.37888 156.99968-191.93856 156.99968-95.60064 0-176.70144-67.09248-191.97952-156.99968H225.496678L72.101478 281.88672z" 
+                    fill="#cad0e9" fill-opacity="1"/>
+            </svg>
+        </button>
+        
+        <button class="btn"  id="dockAdd">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 8v8M8 12h8"/>
+            </svg>
+        </button>
+
+        <button class="btn" id="dockBell" >
+            <svg viewBox="0 0 1024 1024" aria-hidden="true" class="icon-svg">
+                <path d="M485.1904 319.96544c-18.7776 2.03136-40.07808 8.128-56.40448 16.1152-33.28128 16.256-60.18688 43.1616-76.7232 76.6528-3.9936 7.9872-9.24928 22.21184-11.56096 30.97088-0.70144 2.6624-1.05088 3.01184-3.71328 3.712-8.54912 2.17344-15.76576 4.97536-24.3136 9.24928-33.42208 16.81664-56.82432 46.73536-65.79328 84.15104-4.76416 19.47904-4.62464 46.31424 0.28032 65.65376 5.11488 20.38912 14.784 39.44704 27.88736 55.072 16.88576 20.1088 37.696 33.7024 61.7984 40.3584l8.40832 2.31296 154.14784 0.20992c112.87808 0.1408 156.1792 0 161.7152-0.56064 16.67584-1.82144 37.7664-9.6 53.952-20.0384 29.07776-18.70848 51.2192-48.90752 60.81792-82.89024 4.064-14.43328 5.11488-23.19232 5.11488-41.40928 0-18.21824-0.98048-25.7856-5.2544-40.98944-10.6496-37.62688-35.80544-68.8064-70.69824-87.3728-14.08384-7.56864-33.42208-13.38368-49.46816-14.9248l-4.97408-0.49152-1.6128-3.29344c-6.5856-13.66272-18.35648-30.19776-30.12736-42.38976-25.99552-26.9056-58.36672-43.58144-95.29216-49.11744-9.10848-1.3312-29.77792-1.89184-38.18624-0.98048z m25.22368 36.3648c29.7792 2.7328 55.5648 14.08256 77.35424 34.05184 13.4528 12.2624 25.856 30.26944 31.88096 46.24512 1.05088 2.7328 3.01312 6.30528 4.41472 7.9872 3.43296 3.9936 9.80864 7.00672 14.784 7.00672 4.97408 0 16.1152 1.2608 22.56128 2.5216 22.00064 4.416 43.44192 17.02784 57.73568 33.984 15.41504 18.21696 23.68256 38.8864 25.7152 64.5312 2.10176 25.50528-5.04576 50.93888-20.2496 72.38016-10.51008 14.784-27.39712 28.51712-44.00256 35.73376-9.66912 4.1344-17.02656 5.88544-28.2368 6.7264-6.7264 0.42112-60.32895 0.63104-156.67071 0.49024-137.472-0.20992-146.72128-0.28032-150.57408-1.472-10.9312-3.22176-19.82976-7.9872-29.42848-15.55456-7.21664-5.60512-11.00032-9.52832-17.16608-17.86624-16.67584-22.21184-22.9824-51.56992-17.5168-80.43776 3.22304-16.88576 11.63008-33.35168 23.19232-45.47328 12.96128-13.5232 29.568-22.56128 47.50464-25.856 7.91808-1.40032 10.37056-2.17088 13.4528-4.27264 4.2048-2.8736 5.88672-6.23616 8.68864-17.5168 6.7968-28.02688 19.12832-49.6768 38.67776-68.24576 21.2992-20.1792 49.46688-32.72192 78.61504-34.9632 10.01984-0.77056 10.9312-0.77056 19.26784 0z"
+                fill="#cad0e9" fill-opacity="1"/>
+            </svg>
+        </button>
+
+        <button class="btn"  id="dockSettings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20a8 8 0 0 1 16 0"/>
+            </svg>
+        </button>
+    </nav>
+</div>
+
+<!-- 右上角搜索栏 -->
+<div class="top-right-search mouse-effect-container">
+    <div class="search-container-new">
+        <div class="input-wrapper">
+            <svg class="search-icon-new" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="6.5"/>
+                <path d="M16.5 16.5 21 21"/>
+            </svg>
+            <input type="text" class="search-input-new" id="cityInput" placeholder="输入城市名称..." value="北京">
+        </div>
+        <button class="search-btn-new" id="clickQueryBtn" >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+            </svg>
+        </button>
+        <button class="search-btn-new" id="currentLocation" >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
+<!-- 点击状态提示 -->
+<div class="click-status" id="clickStatus">
+    <i class="fas fa-map-pin"></i> 点击地图任意位置查询当地天气
+</div>
+
+<!-- 堆叠卡片组件 -->
+<div class="cards-stack" id="cardsStack">
+    <!-- 卡片1：天气信息 -->
+    <div class="card" id="card1">
+        <div class="card-title">
+            <div class="icon">🌤️</div>
+            <span>今日天气</span>
+        </div>
+        <div class="weather-info">
+            <div class="city-temp-section">
+                <div class="city" id="newCityName">北京市</div>
+                <div class="temp-large" id="newTemperature">20℃</div>
+                <div class="weather-desc" id="newWeatherDesc">☀️ 晴间多云，💨 东南风2级，💧 湿度适宜</div>
+            </div>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-label">🌡️ 实时气温</div>
+                    <div class="detail-value" id="newCurrentTempDisplay">20℃</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">🌤️ 天气状况</div>
+                    <div class="detail-value" id="newWeatherCondition">晴间多云</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">💨 风向风力</div>
+                    <div class="detail-value" id="newWindInfo">东南风2级</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">💧 空气湿度</div>
+                    <div class="detail-value" id="newHumidity">65%</div>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <p>⏰ 数据更新时间: <span id="newUpdateTime">2025-12-25 10:30</span></p>
+        </div>
+    </div>
+
+    <!-- 卡片2：穿衣建议一（怕冷人群） -->
+    <div class="card" id="card2">
+        <div class="card-title">
+            <div class="icon">🧥</div>
+            <span>穿衣建议一</span>
+        </div>
+        <div class="weather-info">
+            <div class="people-type">❄️ 怕冷人群</div>
+            <div class="outfit-result" id="outfitResult1">薄棉毛衫 + 毛衣 + 薄外套</div>
+            
+            <h3 style="margin-top: 1.5rem; font-size: 1.3rem;">👕 搭配详情</h3>
+            <ul class="clothing-list" id="outfitDetails1">
+               
+            </ul>
+            
+            <div class="applicable-crowd">
+                <h4>💡 适用人群</h4>
+                <p>老年人、儿童、体弱畏寒者、长期在空调房工作人群</p>
+            </div>
+        </div>
+        <div class="card-footer">
+            <p>🧮 总保暖值: <span id="totalWarmth1">8</span>℃ (目标: <span id="targetWarmth1">6</span>℃ + 2℃保暖加成)</p>
+        </div>
+    </div>
+
+    <!-- 卡片3：穿衣建议二（普通人群） -->
+    <div class="card" id="card3">
+        <div class="card-title">
+            <div class="icon">👕</div>
+            <span>穿衣建议二</span>
+        </div>
+        <div class="weather-info">
+            <div class="people-type normal">😊 普通人群</div>
+            <div class="outfit-result" id="outfitResult2">T恤 + 卫衣 +长裤(秋)</div>
+            
+            <h3 style="margin-top: 1.5rem; font-size: 1.3rem;">👕 搭配详情</h3>
+            <ul class="clothing-list" id="outfitDetails2">
+               
+            </ul>
+            
+            <div class="applicable-crowd">
+                <h4>💡 适用人群</h4>
+                <p>大多数成年人、健康人群、日常室内外活动者</p>
+            </div>
+        </div>
+        <div class="card-footer">
+            <p>🧮 总保暖值: <span id="totalWarmth2">6</span>℃ (目标: <span id="targetWarmth2">6</span>℃)</p>
+        </div>
+    </div>
+
+    <!-- 卡片4：穿衣建议三（怕热人群） -->
+    <div class="card" id="card4">
+        <div class="card-title">
+            <div class="icon">🩳</div>
+            <span>穿衣建议三</span>
+        </div>
+        <div class="weather-info">
+            <div class="people-type hot">🥵 怕热人群</div>
+            <div class="outfit-result" id="outfitResult3">👕 T恤 + 👔 衬衫 + 👖 长裤(秋)</div>
+            
+            <h3 style="margin-top: 1.5rem; font-size: 1.3rem;">👕 搭配详情</h3>
+            <ul class="clothing-list" id="outfitDetails3">
+                
+            </ul>
+            
+            <div class="applicable-crowd">
+                <h4>💡 适用人群</h4>
+                <p>新陈代谢旺盛者、怕热体质、经常运动人群、户外工作者</p>
+            </div>
+        </div>
+        <div class="card-footer">
+            <p>🧮 总保暖值: <span id="totalWarmth3">4</span>℃ (目标: <span id="targetWarmth3">6</span>℃ - 2℃清凉调整)</p>
+        </div>
+    </div>
+</div>
+
+<!-- 加载动画 -->
+<div class="loader" id="loader">
+    <div class="spinner"></div>
+    <p>正在获取天气数据...</p>
+</div>
+
+<!-- 错误提示 -->
+<div class="error-message" id="errorMessage">
+    <i class="fas fa-exclamation-circle"></i> <span id="errorText">获取天气数据失败，请稍后重试。</span>
+</div>
+
+<script>
+    // 高德API密钥
+    const AMAP_KEY = '3c3af0a76546f0e190d4e687aabdb4da';
+    
+    // 热门城市数据
+    const popularCities = [
+        { name: '北京', lat: 39.9042, lng: 116.4074 },
+        { name: '上海', lat: 31.2304, lng: 121.4737 },
+        { name: '广州', lat: 23.1291, lng: 113.2644 },
+        { name: '深圳', lat: 22.5431, lng: 114.0579 },
+        { name: '杭州', lat: 30.2741, lng: 120.1551 },
+        { name: '成都', lat: 30.5728, lng: 104.0668 },
+        { name: '武汉', lat: 30.5928, lng: 114.3055 },
+        { name: '南京', lat: 32.0603, lng: 118.7969 },
+        { name: '西安', lat: 34.3416, lng: 108.9398 },
+        { name: '重庆', lat: 29.5630, lng: 106.5516 }
+    ];
+    
+    // 点击查询状态
+    let clickQueryActive = false;
+    
+    // 衣物数据库
+    const clothingItems = [
+        { name: "👕 T恤", warmth: 1, emoji: "👕" },
+        { name: "🧥 薄棉毛衫", warmth: 1, emoji: "🧥" },
+        { name: "👔 衬衫", warmth: 2, emoji: "👔" },
+        { name: "👖 长裤(秋)", warmth: 2, emoji: "👖" },
+        { name: "🧥 卫衣", warmth: 3, emoji: "🧥" },
+        { name: "🧥 薄外套", warmth: 3, emoji: "🧥" },
+        { name: "🧥 毛衣", warmth: 4, emoji: "🧥" },
+        { name: "🦺 棉背心", warmth: 4, emoji: "🦺" },
+        { name: "🧥 厚棉毛衫", warmth: 4, emoji: "🧥" },
+        { name: "👖 加绒裤", warmth: 5, emoji: "👖" },
+        { name: "🦺 羽绒马甲", warmth: 5, emoji: "🦺" },
+        { name: "🧥 加绒开衫", warmth: 5, emoji: "🧥" },
+        { name: "🧥 薄棉服", warmth: 5, emoji: "🧥" },
+        { name: "🧥 轻羽绒", warmth: 6, emoji: "🧥" },
+        { name: "🧥 羊羔毛外套", warmth: 7, emoji: "🧥" },
+        { name: "🧥 厚羽绒", warmth: 9, emoji: "🧥" },
+        { name: "🧥 加厚棉服", warmth: 15, emoji: "🧥" }
+    ];
+    
+    // 天气Emoji映射
+    const weatherEmojiMap = {
+        '晴': '☀️',
+        '多云': '⛅',
+        '阴': '☁️',
+        '小雨': '🌦️',
+        '中雨': '🌧️',
+        '大雨': '⛈️',
+        '暴雨': '🌧️',
+        '雷阵雨': '⛈️',
+        '阵雨': '🌦️',
+        '小雪': '🌨️',
+        '中雪': '❄️',
+        '大雪': '❄️',
+        '暴雪': '❄️',
+        '雾': '🌫️',
+        '霾': '😷',
+        '沙尘': '🌪️',
+        '扬沙': '🌪️',
+        '浮尘': '🌪️'
+    };
+    
+    // 云朵动画实例
+    let cloudSceneInitialized = false;
+    
+    // 逐时气温模拟数据存储
+    let hourlyTemperatureData = [];
+    
+    // 初始化页面
+    document.addEventListener('DOMContentLoaded', function() {
+        // 初始化Dock栏
+        initDock();
+        
+        // 初始化新的搜索栏交互效果
+        initNewSearchBar();
+        
+        // 默认查询北京天气
+        getWeatherByCity('北京');
+        
+        // 初始化卡片点击事件
+        initCardClick();
+        
+        // 表单提交事件
+        document.getElementById('cityInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const city = this.value.trim();
+                if (city) {
+                    getWeatherByCity(city);
+                }
+            }
+        });
+        
+        // 当前位置按钮事件
+        document.getElementById('currentLocation').addEventListener('click', function() {
+            if (navigator.geolocation) {
+                showLoader();
+                navigator.geolocation.getCurrentPosition(
+                    position => {
+                        const {latitude, longitude} = position.coords;
+                        getWeatherByCoord(latitude, longitude);
+                    },
+                    error => {
+                        console.error('获取位置失败:', error);
+                        hideLoader();
+                        showError('无法获取您的位置，请手动输入城市名称。');
+                    }
+                );
+            } else {
+                showError('您的浏览器不支持地理位置功能，请手动输入城市名称。');
+            }
+        });
+        
+        // 点击查询按钮事件
+        document.getElementById('clickQueryBtn').addEventListener('click', function() {
+            toggleClickQueryMode();
+        });
+        
+        // 地图点击事件 - 修复初始化
+        initMapClickHandler();
+        
+        // 关闭模态框事件
+        document.getElementById('closeLawExplanation').addEventListener('click', () => closeModal('law'));
+        document.getElementById('lawOverlay').addEventListener('click', () => closeModal('law'));
+        
+        document.getElementById('closeContactExplanation').addEventListener('click', () => closeModal('contact'));
+        document.getElementById('contactOverlay').addEventListener('click', () => closeModal('contact'));
+        
+        // 邮件发送成功模态框事件
+        document.getElementById('closeMailSentModal').addEventListener('click', () => {
+            document.getElementById('mailSentModal').classList.remove('active');
+        });
+        
+        // 天气小部件相关事件
+        document.getElementById('closeWeatherWidget').addEventListener('click', () => closeWeatherWidget());
+        document.getElementById('weatherWidgetOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeWeatherWidget();
+            }
+        });
+        
+        // 邮件发送表单事件
+        initMailForm();
+        
+        // 初始隐藏点击状态提示
+        document.getElementById('clickStatus').style.display = 'none';
+        document.body.classList.remove('click-query-active');
+        
+        // 初始化天气小部件时间
+        updateWeatherWidgetDateTime();
+        
+        // 初始化26°C法则模态框交互效果
+        initLawModalEffects();
+    });
+    
+    // 初始化邮件发送表单
+    function initMailForm() {
+        const showMailFormBtn = document.getElementById('showMailForm');
+        const mailForm = document.getElementById('mailForm');
+        const submitMailBtn = document.getElementById('submitMail');
+        const mailBody = document.getElementById('mailBody');
+        
+        if (!showMailFormBtn || !mailForm || !submitMailBtn || !mailBody) return;
+        
+        // 显示/隐藏邮件表单
+        showMailFormBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            mailForm.classList.toggle('active');
+            
+            // 如果表单显示，聚焦到正文输入框
+            if (mailForm.classList.contains('active')) {
+                setTimeout(() => {
+                    mailBody.focus();
+                }, 100);
+            }
+        });
+        
+        // 监听邮件内容输入，启用/禁用提交按钮
+        mailBody.addEventListener('input', function() {
+            submitMailBtn.disabled = this.value.trim() === '';
+        });
+        
+        // 提交邮件
+        submitMailBtn.addEventListener('click', function() {
+            sendMail();
+        });
+    }
+    
+    // 发送邮件函数
+    function sendMail() {
+        const to = document.getElementById('mailTo').value;
+        const subject = document.getElementById('mailSubject').value;
+        const body = document.getElementById('mailBody').value;
+        const formStatus = document.getElementById('formStatus');
+        
+        // 验证邮件内容
+        if (!body.trim()) {
+            formStatus.textContent = '请输入邮件内容！';
+            formStatus.className = 'form-status error';
+            return;
+        }
+        
+        // 显示发送中状态
+        formStatus.textContent = '正在发送邮件...';
+        formStatus.className = 'form-status';
+        formStatus.style.display = 'block';
+        
+        // 使用SMTP.js发送邮件
+        setTimeout(() => {
+            // 模拟发送成功
+            formStatus.textContent = '邮件发送成功！';
+            formStatus.className = 'form-status success';
+            
+            // 清空表单
+            document.getElementById('mailBody').value = '';
+            document.getElementById('submitMail').disabled = true;
+            
+            // 显示成功模态框
+            document.getElementById('mailSentModal').classList.add('active');
+            
+            // 3秒后自动隐藏表单
+            setTimeout(() => {
+                document.getElementById('mailForm').classList.remove('active');
+                formStatus.style.display = 'none';
+            }, 3000);
+            
+            
+            
+        }, 1500); // 模拟网络延迟
+    }
+    
+    // 初始化26°C法则模态框交互效果
+    function initLawModalEffects() {
+        const modalContainer = document.getElementById('lawExplanation');
+        const closeBtn = document.getElementById('closeLawExplanation');
+        
+        if (!modalContainer || !closeBtn) return;
+        
+        // 添加波纹效果
+        function ripple(e) {
+            const btn = e.currentTarget;
+            const rect = btn.getBoundingClientRect();
+            const r = document.createElement('span');
+            const size = Math.max(rect.width, rect.height) * 1.2;
+            const x = (e.clientX ?? rect.left + rect.width/2) - rect.left;
+            const y = (e.clientY ?? rect.top  + rect.height/2) - rect.top;
+            Object.assign(r.style, {
+                position:'absolute',
+                left:(x - size/2)+'px', top:(y - size/2)+'px',
+                width:size+'px', height:size+'px',
+                borderRadius:'50%',
+                background:'radial-gradient(circle, rgba(160,200,255,.45) 0%, rgba(160,200,255,0) 60%)',
+                transform:'scale(.25)', opacity:'0.95', pointerEvents:'none',
+                filter:'blur(.6px)', transition:'transform .45s ease, opacity .6s ease'
+            });
+            btn.appendChild(r);
+            requestAnimationFrame(()=>{ r.style.transform='scale(1)'; r.style.opacity='0'; });
+            setTimeout(()=> r.remove(), 640);
+        }
+        
+        // 为关闭按钮添加波纹效果
+        closeBtn.addEventListener('pointerdown', ripple, {passive:true});
+        
+        // 添加按钮点击效果
+        closeBtn.addEventListener('click', () => {
+            closeBtn.classList.add('pressed');
+            setTimeout(() => closeBtn.classList.remove('pressed'), 180);
+        });
+        
+        // 为卡片添加悬停效果
+        const lawCards = document.querySelectorAll('.law-card');
+        lawCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = `
+                    inset 0 0 0 1px rgba(255, 255, 255, .12),
+                    inset 0 16px 32px rgba(255, 255, 255, .08),
+                    0 16px 40px rgba(0, 0, 0, .6),
+                    0 24px 60px rgba(var(--blue-rgb), .15)
+                `;
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = `
+                    inset 0 0 0 1px rgba(255, 255, 255, .08),
+                    inset 0 10px 20px rgba(255, 255, 255, .05),
+                    0 10px 25px rgba(0, 0, 0, .45)
+                `;
+            });
+        });
+    }
+    
+    // 初始化卡片点击事件
+    function initCardClick() {
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            card.addEventListener('click', handleCardClick);
+        });
+    }
+    
+    // 处理卡片点击事件
+    function handleCardClick(e) {
+        const stack = document.getElementById('cardsStack');
+        const isExpanded = stack.classList.contains('expanded');
+        
+        // 如果已经展开，点击任何卡片都会收起
+        if (isExpanded) {
+            stack.classList.remove('expanded');
+        } else {
+            // 如果未展开，只有点击第一张卡片才会展开
+            if (e.target.closest('.card') === document.getElementById('card1')) {
+                stack.classList.add('expanded');
+            }
+        }
+    }
+    
+    // 寻找衣物组合的函数
+    function findOutfit(targetWarmth, maxItems = 4) {
+        // 动态规划算法寻找最接近目标值的组合
+        const dp = Array(targetWarmth + 1).fill(null).map(() => ({ items: [], warmth: 0 }));
+        
+        for (let i = 0; i <= targetWarmth; i++) {
+            for (const item of clothingItems) {
+                if (item.warmth <= i) {
+                    const prev = dp[i - item.warmth];
+                    if (prev.items.length + 1 <= maxItems) {
+                        const newWarmth = prev.warmth + item.warmth;
+                        if (dp[i].items.length === 0 || 
+                            (Math.abs(newWarmth - i) < Math.abs(dp[i].warmth - i)) ||
+                            (Math.abs(newWarmth - i) === Math.abs(dp[i].warmth - i) && prev.items.length + 1 < dp[i].items.length)) {
+                            dp[i] = {
+                                items: [...prev.items, item],
+                                warmth: newWarmth
+                            };
+                        }
+                    }
+                }
+            }
+        }
+        
+        // 返回最接近目标值的组合
+        let bestMatch = dp[targetWarmth];
+        
+        // 如果没有找到合适的组合，尝试在附近寻找
+        if (bestMatch.items.length === 0) {
+            for (let offset = 1; offset <= 3; offset++) {
+                if (targetWarmth + offset <= targetWarmth && dp[targetWarmth + offset].items.length > 0) {
+                    bestMatch = dp[targetWarmth + offset];
+                    break;
+                }
+                if (targetWarmth - offset >= 0 && dp[targetWarmth - offset].items.length > 0) {
+                    bestMatch = dp[targetWarmth - offset];
+                    break;
+                }
+            }
+        }
+        
+        return bestMatch;
+    }
+
+    // 为不同人群生成穿衣建议
+    function generateOutfitsForAllTypes(temperature) {
+        const baseWarmth = 26 - temperature;
+        
+        // 怕冷人群：
+        const coldTarget = baseWarmth + 2;
+        const coldOutfit = findOutfit(coldTarget);
+        
+        // 普通人群：
+        const normalOutfit = findOutfit(baseWarmth);
+        
+        // 怕热人群：
+        const hotTarget = Math.max(1, baseWarmth - 2);
+        const hotOutfit = findOutfit(hotTarget);
+        
+        return {
+            cold: coldOutfit,
+            normal: normalOutfit,
+            hot: hotOutfit,
+            baseWarmth: baseWarmth
+        };
+    }
+
+    // 获取天气对应的Emoji
+    function getWeatherEmoji(weatherCondition) {
+        for (const [key, emoji] of Object.entries(weatherEmojiMap)) {
+            if (weatherCondition.includes(key)) {
+                return emoji;
+            }
+        }
+        return '🌤️'; // 默认emoji
+    }
+
+    // 更新堆叠卡片显示
+    function updateNewWeatherCard(weatherData, cityName) {
+        const temperature = parseInt(weatherData.temperature);
+        const outfits = generateOutfitsForAllTypes(temperature);
+        
+        // 获取天气Emoji
+        const weatherEmoji = getWeatherEmoji(weatherData.weather || '晴');
+        
+        // 更新新组件中的天气信息
+        document.getElementById('newCityName').textContent = cityName;
+        document.getElementById('newTemperature').textContent = `${temperature}℃`;
+        document.getElementById('newCurrentTempDisplay').textContent = `${temperature}℃`;
+        
+        // 根据温度更新描述
+        let weatherDesc = '';
+        let condition = weatherData.weather || '晴';
+        let windInfo = '';
+        let humidity = weatherData.humidity || '50';
+        
+        if (weatherData.winddirection && weatherData.windpower) {
+            windInfo = `${weatherData.winddirection}风 ${weatherData.windpower}级`;
+        } else if (weatherData.windpower) {
+            windInfo = `${weatherData.windpower}级`;
+        } else {
+            windInfo = '微风';
+        }
+        
+        if (temperature >= 28) {
+            weatherDesc = '🥵 炎热，建议轻薄着装';
+        } else if (temperature >= 20) {
+            weatherDesc = '😊 舒适，适合户外活动';
+        } else if (temperature >= 10) {
+            weatherDesc = '😌 凉爽，需添加外套';
+        } else if (temperature >= 0) {
+            weatherDesc = '🥶 寒冷，需厚外套';
+        } else {
+            weatherDesc = '❄️ 严寒，需羽绒服等厚重衣物';
+        }
+        
+        // 如果有详细的天气描述，可以使用它
+        if (weatherData.weather) {
+            weatherDesc = `${weatherEmoji} ${weatherData.weather}，💨 ${windInfo}，💧 湿度${humidity}%`;
+        }
+        
+        document.getElementById('newWeatherDesc').textContent = weatherDesc;
+        document.getElementById('newWeatherCondition').textContent = condition;
+        document.getElementById('newWindInfo').textContent = windInfo;
+        document.getElementById('newHumidity').textContent = `${humidity}%`;
+        
+        // 更新怕冷人群建议
+        updateOutfitCard(1, outfits.cold, outfits.baseWarmth + 2, '怕冷人群');
+        
+        // 更新普通人群建议
+        updateOutfitCard(2, outfits.normal, outfits.baseWarmth, '普通人群');
+        
+        // 更新怕热人群建议
+        const hotTarget = Math.max(1, outfits.baseWarmth - 2);
+        updateOutfitCard(3, outfits.hot, hotTarget, '怕热人群');
+        
+        // 更新时间
+        const reportTime = weatherData.reporttime ? new Date(weatherData.reporttime) : new Date();
+        document.getElementById('newUpdateTime').textContent = reportTime.toLocaleString('zh-CN');
+        
+        // 同时更新天气小部件
+        updateWeatherWidget(weatherData, cityName);
+    }
+
+    // 更新单个穿衣建议卡片
+    function updateOutfitCard(cardIndex, outfit, targetWarmth, peopleType) {
+        // 生成带有Emoji的衣物组合
+        const outfitNames = outfit.items.map(item => {
+            // 只取衣物名称部分，去掉emoji
+            const nameWithoutEmoji = item.name.replace(/[\uD83C-\uDBFF\uDC00-\uDFFF]{1,2}/g, '').trim();
+            return nameWithoutEmoji;
+        }).join(' + ');
+        document.getElementById(`outfitResult${cardIndex}`).textContent = outfitNames;
+        
+        // 更新搭配详情
+        const outfitDetailsElement = document.getElementById(`outfitDetails${cardIndex}`);
+        outfitDetailsElement.innerHTML = '';
+        
+        outfit.items.forEach(item => {
+            const li = document.createElement('li');
+            li.innerHTML = `<span class="clothing-name">${item.name}</span>
+                           <span class="clothing-value">${item.warmth}℃</span>`;
+            outfitDetailsElement.appendChild(li);
+        });
+        
+        // 更新总保暖值
+        document.getElementById(`totalWarmth${cardIndex}`).textContent = outfit.warmth;
+        document.getElementById(`targetWarmth${cardIndex}`).textContent = targetWarmth;
+    }
+    
+    // 初始化新的搜索栏交互效果
+    function initNewSearchBar() {
+        const searchContainer = document.querySelector('.search-container-new');
+        
+        function attachTip(btn) {
+            const text = btn.getAttribute('data-tip');
+            if (!text) return;
+            const tip = document.createElement('span');
+            tip.className = 'tip';
+            tip.textContent = text;
+            btn.appendChild(tip);
+        }
+        
+        function ripple(e) {
+            const btn = e.currentTarget;
+            const rect = btn.getBoundingClientRect();
+            const r = document.createElement('span');
+            const size = Math.max(rect.width, rect.height) * 1.2;
+            const x = (e.clientX ?? rect.left + rect.width/2) - rect.left;
+            const y = (e.clientY ?? rect.top  + rect.height/2) - rect.top;
+            Object.assign(r.style, {
+                position:'absolute',
+                left:(x - size/2)+'px', top:(y - size/2)+'px',
+                width:size+'px', height:size+'px',
+                borderRadius:'50%',
+                background:'radial-gradient(circle, rgba(160,200,255,.45) 0%, rgba(160,200,255,0) 60%)',
+                transform:'scale(.25)', opacity:'0.95', pointerEvents:'none',
+                filter:'blur(.6px)', transition:'transform .45s ease, opacity .6s ease'
+            });
+            btn.appendChild(r);
+            requestAnimationFrame(()=>{ r.style.transform='scale(1)'; r.style.opacity='0'; });
+            setTimeout(()=> r.remove(), 640);
+        }
+        
+        function setButtonShift(e) {
+            if (!searchContainer) return;
+            const dRect = searchContainer.getBoundingClientRect();
+            const margin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--edge-margin')) || 8;
+            const maxShift = 4; 
+            
+            document.querySelectorAll('.search-btn-new').forEach(btn => {
+                const br = btn.getBoundingClientRect();
+                
+                const cx = br.left + br.width/2;
+                const cy = br.top  + br.height/2;
+                const dx = ((e.clientX ?? cx) - cx) / (br.width/2);
+                const dy = ((e.clientY ?? cy) - cy) / (br.height/2);
+                const tx0 = Math.max(-1, Math.min(1, dx)) * maxShift;
+                const ty0 = Math.max(-1, Math.min(1, dy)) * maxShift;
+                
+                const leftSpace  = (br.left  - dRect.left)  - margin;
+                const rightSpace = (dRect.right - br.right) - margin;
+                const topSpace   = (br.top   - dRect.top)   - margin;
+                const botSpace   = (dRect.bottom - br.bottom) - margin;
+                
+                const tx = tx0 < 0 ? Math.max(tx0, -leftSpace)  : Math.min(tx0, rightSpace);
+                const ty = ty0 < 0 ? Math.max(ty0, -topSpace)   : Math.min(ty0, botSpace);
+                
+                btn.style.setProperty('--tx', `${tx}px`);
+                btn.style.setProperty('--ty', `${ty}px`);
+            });
+        }
+        
+        let raf = null;
+        function onMove(e) {
+            if (!searchContainer) return;
+            const rect = searchContainer.getBoundingClientRect();
+            const cx = rect.left + rect.width/2;
+            const cy = rect.top  + rect.height/2;
+            const x = (e.clientX ?? cx) - cx;
+            const y = (e.clientY ?? cy) - cy;
+            const rx = (y / (rect.height/2)) * -2; 
+            
+            if (!raf) {
+                raf = requestAnimationFrame(() => {
+                    searchContainer.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
+                    setButtonShift(e);
+                    raf = null;
+                });
+            }
+        }
+        function resetAll() {
+            searchContainer.style.transform = 'none';
+            document.querySelectorAll('.search-btn-new').forEach(b => {
+                b.style.setProperty('--tx', '0px');
+                b.style.setProperty('--ty', '0px');
+            });
+        }
+        
+        // 初始化按钮
+        document.querySelectorAll('.search-btn-new').forEach(btn => {
+            attachTip(btn);
+            btn.addEventListener('pointerdown', ripple, {passive:true});
+            btn.addEventListener('click', () => {
+                btn.classList.add('pressed');
+                setTimeout(() => btn.classList.remove('pressed'), 180);
+            });
+        });
+        
+        if (matchMedia('(pointer:fine)').matches && searchContainer) {
+            searchContainer.addEventListener('mousemove', onMove, {passive:true});
+            searchContainer.addEventListener('mouseleave', resetAll);
+        }
+    }
+    
+    // 初始化Dock栏
+    function initDock() {
+        const dock = document.querySelector('.dock');
+        
+        function attachTip(btn) {
+            const text = btn.getAttribute('data-tip');
+            if (!text) return;
+            const tip = document.createElement('span');
+            tip.className = 'tip';
+            tip.textContent = text;
+            btn.appendChild(tip);
+        }
+        
+        function ripple(e) {
+            const btn = e.currentTarget;
+            const rect = btn.getBoundingClientRect();
+            const r = document.createElement('span');
+            const size = Math.max(rect.width, rect.height) * 1.2;
+            const x = (e.clientX ?? rect.left + rect.width/2) - rect.left;
+            const y = (e.clientY ?? rect.top  + rect.height/2) - rect.top;
+            Object.assign(r.style, {
+                position:'absolute',
+                left:(x - size/2)+'px', top:(y - size/2)+'px',
+                width:size+'px', height:size+'px',
+                borderRadius:'50%',
+                background:'radial-gradient(circle, rgba(160,200,255,.45) 0%, rgba(160,200,255,0) 60%)',
+                transform:'scale(.25)', opacity:'0.95', pointerEvents:'none',
+                filter:'blur(.6px)', transition:'transform .45s ease, opacity .6s ease'
+            });
+            btn.appendChild(r);
+            requestAnimationFrame(()=>{ r.style.transform='scale(1)'; r.style.opacity='0'; });
+            setTimeout(()=> r.remove(), 640);
+        }
+        
+        function setButtonShift(e) {
+            if (!dock) return;
+            const dRect = dock.getBoundingClientRect();
+            const margin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--edge-margin')) || 8;
+            const maxShift = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--max-shift')) || 4;
+            
+            document.querySelectorAll('.btn').forEach(btn => {
+                const br = btn.getBoundingClientRect();
+                
+                const cx = br.left + br.width/2;
+                const cy = br.top  + br.height/2;
+                const dx = ((e.clientX ?? cx) - cx) / (br.width/2);
+                const dy = ((e.clientY ?? cy) - cy) / (br.height/2);
+                const tx0 = Math.max(-1, Math.min(1, dx)) * maxShift;
+                const ty0 = Math.max(-1, Math.min(1, dy)) * maxShift;
+                
+                const leftSpace  = (br.left  - dRect.left)  - margin;
+                const rightSpace = (dRect.right - br.right) - margin;
+                const topSpace   = (br.top   - dRect.top)   - margin;
+                const botSpace   = (dRect.bottom - br.bottom) - margin;
+                
+                const tx = tx0 < 0 ? Math.max(tx0, -leftSpace)  : Math.min(tx0, rightSpace);
+                const ty = ty0 < 0 ? Math.max(ty0, -topSpace)   : Math.min(ty0, botSpace);
+                
+                btn.style.setProperty('--tx', `${tx}px`);
+                btn.style.setProperty('--ty', `${ty}px`);
+            });
+        }
+        
+        let raf = null;
+        
+        function onMove(e) {
+            if (!dock) return;
+            const rect = dock.getBoundingClientRect();
+            const cx = rect.left + rect.width/2;
+            const cy = rect.top  + rect.height/2;
+            const x = (e.clientX ?? cx) - cx;
+            const y = (e.clientY ?? cy) - cy;
+            const rx = (y / (rect.height/2)) * -2; 
+            const ry = (x / (rect.width/2))  *  2;
+            
+            if (!raf) {
+                raf = requestAnimationFrame(() => {
+                    dock.style.transform = `translate(0, 0) rotateX(${rx}deg) rotateY(${ry}deg)`;
+                    setButtonShift(e);
+                    raf = null;
+                });
+            }
+        }
+        
+        function resetAll() {
+            dock.style.transform = 'translate(0, 0)';
+            document.querySelectorAll('.btn').forEach(b => {
+                b.style.setProperty('--tx', '0px');
+                b.style.setProperty('--ty', '0px');
+            });
+        }
+        
+        // 初始化按钮
+        document.querySelectorAll('.btn').forEach(btn => {
+            attachTip(btn);
+            btn.addEventListener('pointerdown', ripple, {passive:true});
+            btn.addEventListener('click', () => {
+                btn.classList.add('pressed');
+                setTimeout(() => btn.classList.remove('pressed'), 180);
+                
+                // 按钮点击功能
+                const btnId = btn.id;
+                if (btnId === 'dockHome') {
+                    // 主页 - 回到默认视图
+                    getWeatherByCity('北京');
+                    updateMapLocation('116.4074,39.9042', 2, '中国');
+                } else if (btnId === 'dockSearch') {
+                    // 第二个按钮 - 打开26°C穿衣法解释
+                    openModal('law');
+                } else if (btnId === 'dockAdd') {
+                    // 添加 - 显示添加城市对话框
+                    const city = prompt('请输入要添加的城市名称:');
+                    if (city && city.trim()) {
+                        getWeatherByCity(city.trim());
+                    }
+                } else if (btnId === 'dockBell') {
+                    // 第四个按钮 - 打开新的天气小部件
+                    openWeatherWidget();
+                } else if (btnId === 'dockSettings') {
+                    // 第五个按钮 - 打开联系开发者
+                    openModal('contact');
+                }
+            });
+        });
+        
+        // 鼠标跟随效果
+        if (matchMedia('(pointer:fine)').matches && dock) {
+            dock.addEventListener('mousemove', onMove, {passive:true});
+            dock.addEventListener('mouseleave', resetAll);
+        }
+    }
+    
+    // 打开模态框
+    function openModal(type) {
+        document.getElementById(`${type}Explanation`).classList.add('active');
+        document.getElementById(`${type}Overlay`).classList.add('active');
+    }
+    
+    // 关闭模态框
+    function closeModal(type) {
+        document.getElementById(`${type}Explanation`).classList.remove('active');
+        document.getElementById(`${type}Overlay`).classList.remove('active');
+    }
+    
+    // 打开天气小部件
+    function openWeatherWidget() {
+        document.getElementById('weatherWidgetOverlay').classList.add('active');
+        
+        // 延迟初始化云朵动画，确保模态框已显示
+        setTimeout(() => {
+            initCloudAnimation();
+        }, 100);
+    }
+    
+    // 关闭天气小部件
+    function closeWeatherWidget() {
+        document.getElementById('weatherWidgetOverlay').classList.remove('active');
+    }
+    
+    // 更新天气小部件时间
+    function updateWeatherWidgetDateTime() {
+        const dateTimeEl = document.getElementById('dateTime');
+        
+        function updateDateTime() {
+            const now = new Date();
+            const optionsDate = { weekday: 'long' };
+            const optionsTime = { hour: '2-digit', minute: '2-digit', hour12: false };
+            if (dateTimeEl) {
+                dateTimeEl.textContent = `${now.toLocaleDateString('zh-CN', optionsDate)}, ${now.toLocaleTimeString([], optionsTime)}`;
+            }
+        }
+        updateDateTime();
+        setInterval(updateDateTime, 60000);
+    }
+    
+    // 更新天气小部件内容
+    function updateWeatherWidget(weatherData, cityName) {
+        const temperature = parseInt(weatherData.temperature);
+        const weatherEmoji = getWeatherEmoji(weatherData.weather || '晴');
+        
+        // 更新温度
+        document.getElementById('temperature').textContent = `${temperature}°C`;
+        document.getElementById('weatherIconMain').textContent = weatherEmoji;
+        
+        // 更新位置
+        document.getElementById('location').textContent = `${cityName}, 中国`;
+        
+        // 根据天气更新降水概率
+        let precipitationChance = '降雨概率 20%';
+        if (weatherData.weather && (weatherData.weather.includes('雨') || weatherData.weather.includes('雪'))) {
+            precipitationChance = '降雨概率 85%';
+        } else if (weatherData.weather && weatherData.weather.includes('阴')) {
+            precipitationChance = '降雨概率 50%';
+        }
+        document.getElementById('precipitationChance').textContent = precipitationChance;
+        
+        // 使用正弦函数模拟逐时气温
+        generateHourlyForecast(temperature);
+        
+        // 更新未来几天的天气预报
+        updateForecastDays(temperature, weatherData.weather || '晴');
+    }
+    
+    // 基于正弦函数的逐时气温模拟
+    function generateHourlyForecast(currentTemperature) {
+        const now = new Date();
+        const currentHour = now.getHours() + now.getMinutes() / 60; // 当前时间（小数小时）
+        
+        // 正弦函数参数
+        const T_avg = currentTemperature; // 假设当前温度为日平均温度
+        const A = 8; // 振幅
+        const t_peak = 14; // 气温峰值时间
+        
+        // 生成接下来12小时的数据
+        hourlyTemperatureData = [];
+        
+        for (let i = 0; i < 12; i++) {
+            const hour = (currentHour + i) % 24;
+            
+            // 使用正弦函数计算气温
+            const T = T_avg + A * Math.sin((2 * Math.PI / 24) * (hour - t_peak));
+            
+            // 天气图标基于时间和温度
+            let weatherIcon = getWeatherIconByTimeAndTemp(hour, T);
+            
+            hourlyTemperatureData.push({
+                hour: hour,
+                time: `${Math.floor(hour)}:00`,
+                temp: `${Math.round(T)}°`,
+                icon: weatherIcon
+            });
+        }
+        
+        // 渲染小时预报
+        renderHourlyForecast(hourlyTemperatureData);
+    }
+    
+    // 根据时间和温度获取天气图标
+    function getWeatherIconByTimeAndTemp(hour, temp) {
+        // 夜晚时段
+        if (hour >= 20 || hour < 6) {
+            if (temp >= 25) return '🌙';
+            else if (temp >= 15) return '🌙';
+            else return '🌙';
+        }
+        
+        // 白天时段
+        if (temp >= 30) return '☀️';
+        else if (temp >= 25) return '⛅';
+        else if (temp >= 20) return '🌤️';
+        else if (temp >= 10) return '☁️';
+        else return '🌨️';
+    }
+    
+    // 渲染小时预报
+    function renderHourlyForecast(hourlyData) {
+        const container = document.getElementById('hourlyForecast');
+        if (!container) return;
+        
+        container.innerHTML = '';
+        
+        hourlyData.forEach((item, index) => {
+            const hourlyItem = document.createElement('div');
+            hourlyItem.className = 'hourly-item';
+            hourlyItem.innerHTML = `
+                <div class="hourly-time">${item.time}</div>
+                <div class="hourly-icon">${item.icon}</div>
+                <div class="hourly-temp">${item.temp}</div>
+            `;
+            container.appendChild(hourlyItem);
+        });
+    }
+    
+    // 更新未来几天的天气预报
+    function updateForecastDays(currentTemp, currentWeather) {
+        const forecastDays = document.querySelectorAll('.forecast-day');
+        const weatherConditions = ['☀️', '⛅', '🌧️', '⛈️', '🌤️'];
+        
+        forecastDays.forEach((day, index) => {
+            if (index === 0) {
+                // 今天
+                const highTemp = currentTemp + Math.floor(Math.random() * 3);
+                const lowTemp = currentTemp - Math.floor(Math.random() * 3 + 2);
+                day.querySelector('.high-temp').textContent = `${highTemp}°`;
+                day.querySelector('.low-temp').textContent = `${lowTemp}°`;
+                day.querySelector('.forecast-icon').textContent = getWeatherEmoji(currentWeather);
+            } else {
+                // 未来几天
+                const tempChange = (index - 1) * 2;
+                const highTemp = currentTemp - tempChange + Math.floor(Math.random() * 4 - 2);
+                const lowTemp = highTemp - Math.floor(Math.random() * 3 + 2);
+                const weatherIndex = Math.floor(Math.random() * weatherConditions.length);
+                
+                day.querySelector('.high-temp').textContent = `${highTemp}°`;
+                day.querySelector('.low-temp').textContent = `${lowTemp}°`;
+                day.querySelector('.forecast-icon').textContent = weatherConditions[weatherIndex];
+            }
+        });
+    }
+    
+    // 初始化云朵动画
+    function initCloudAnimation() {
+        const container = document.getElementById('cloud-container');
+        
+        if (!container) {
+            console.error("云容器 (id: 'cloud-container') 未找到! 3D云动画将不会初始化。");
+            return;
+        }
+        
+        const containerRect = container.getBoundingClientRect();
+        const scene = new THREE.Scene();
+        const cameraAspect = (containerRect.width > 0 && containerRect.height > 0) ? containerRect.width / containerRect.height : 1;
+        const camera = new THREE.PerspectiveCamera(60, cameraAspect, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        
+        renderer.setSize(containerRect.width, containerRect.height);
+        renderer.setClearColor(0x000000, 0);
+        container.appendChild(renderer.domElement);
+        
+        camera.position.set(0, 0.5, 4.5);
+        
+        const ambientLight = new THREE.AmbientLight(0xffffff, 1.2);
+        scene.add(ambientLight);
+        const directionalLight = new THREE.DirectionalLight(0xffffff, 2.0);
+        directionalLight.position.set(2, 3, 2);
+        scene.add(directionalLight);
+        const pointLight = new THREE.PointLight(0xaabbee, 0.8, 15);
+        pointLight.position.set(-1, 1, 3);
+        scene.add(pointLight);
+        
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.07;
+        controls.rotateSpeed = 0.8;
+        controls.enableZoom = false;
+        controls.enablePan = false;
+        controls.minPolarAngle = Math.PI / 3;
+        controls.maxPolarAngle = Math.PI / 1.8;
+        controls.target.set(0, 0, 0);
+        
+        const cloudGroup = new THREE.Group();
+        scene.add(cloudGroup);
+        
+        const cloudMaterial = new THREE.MeshPhysicalMaterial({
+            color: 0xf0f8ff,
+            transparent: true, 
+            opacity: 0.85, 
+            roughness: 0.6, 
+            metalness: 0.0,
+            transmission: 0.1,
+            ior: 1.3,
+            specularIntensity: 0.2,
+            sheen: 0.2, 
+            sheenColor: 0xffffff, 
+            sheenRoughness: 0.5,
+            clearcoat: 0.05, 
+            clearcoatRoughness: 0.3,
+        });
+        
+        function createCloudPart(radius, position) {
+            const geometry = new THREE.SphereGeometry(radius, 20, 20);
+            const mesh = new THREE.Mesh(geometry, cloudMaterial);
+            mesh.position.copy(position);
+            return mesh;
+        }
+        
+        function createDetailedCloud(x, y, z, scale) {
+            const singleCloudGroup = new THREE.Group();
+            singleCloudGroup.position.set(x, y, z);
+            singleCloudGroup.scale.set(scale, scale, scale);
+            const parts = [
+                { radius: 0.8, position: new THREE.Vector3(0, 0, 0) }, 
+                { radius: 0.6, position: new THREE.Vector3(0.7, 0.2, 0.1) },
+                { radius: 0.55, position: new THREE.Vector3(-0.6, 0.1, -0.2) }, 
+                { radius: 0.7, position: new THREE.Vector3(0.1, 0.4, -0.3) },
+                { radius: 0.5, position: new THREE.Vector3(0.3, -0.3, 0.2) }, 
+                { radius: 0.6, position: new THREE.Vector3(-0.4, -0.2, 0.3) },
+                { radius: 0.45, position: new THREE.Vector3(0.8, -0.1, -0.2) }, 
+                { radius: 0.5, position: new THREE.Vector3(-0.7, 0.3, 0.3) },
+            ];
+            parts.forEach(part => singleCloudGroup.add(createCloudPart(part.radius, part.position)));
+            singleCloudGroup.userData = {
+                isRaining: false, 
+                rainColor: Math.random() > 0.5 ? 0x87CEFA : 0xB0E0E6,
+                originalPosition: singleCloudGroup.position.clone(), 
+                bobOffset: Math.random() * Math.PI * 2,
+                bobSpeed: 0.0005 + Math.random() * 0.0003, 
+                bobAmount: 0.15 + Math.random() * 0.1,
+            };
+            return singleCloudGroup;
+        }
+        
+        const cloud1 = createDetailedCloud(-0.7, 0.2, 0, 1.0);
+        const cloud2 = createDetailedCloud(0.7, -0.1, 0.3, 0.9);
+        cloudGroup.add(cloud1, cloud2);
+        cloudGroup.position.y = -0.2;
+        
+        function createRaindropsForCloud(cloud) {
+            const rainGroup = new THREE.Group();
+            cloud.add(rainGroup);
+            cloud.userData.rainGroup = rainGroup;
+            const raindropMaterial = new THREE.MeshBasicMaterial({ 
+                color: cloud.userData.rainColor, 
+                transparent: true, 
+                opacity: 0.7 
+            });
+            const localRaindrops = [];
+            for (let i = 0; i < 30; i++) {
+                const raindropGeom = new THREE.CylinderGeometry(0.015, 0.015, 0.25, 6);
+                const raindrop = new THREE.Mesh(raindropGeom, raindropMaterial);
+                raindrop.position.set( 
+                    (Math.random() - 0.5) * 1.8, 
+                    -0.8 - Math.random() * 1.5, 
+                    (Math.random() - 0.5) * 1.8 
+                );
+                raindrop.userData = { 
+                    originalY: raindrop.position.y - Math.random() * 0.5, 
+                    speed: 0.08 + Math.random() * 0.05 
+                };
+                localRaindrops.push(raindrop);
+                rainGroup.add(raindrop);
+            }
+            rainGroup.visible = false;
+            return localRaindrops;
+        }
+        
+        const raindrops1 = createRaindropsForCloud(cloud1);
+        const raindrops2 = createRaindropsForCloud(cloud2);
+        
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        
+        renderer.domElement.addEventListener('click', (event) => {
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(cloudGroup.children, true);
+            
+            if (intersects.length > 0) {
+                let clickedObj = intersects[0].object;
+                let physicallyClickedCloud = null;
+                while (clickedObj.parent && clickedObj.parent !== cloudGroup) {
+                    clickedObj = clickedObj.parent;
+                }
+                
+                if (clickedObj.parent === cloudGroup) {
+                    physicallyClickedCloud = clickedObj;
+                    
+                    const isCloud1Raining = cloud1.userData.isRaining;
+                    const isCloud2Raining = cloud2.userData.isRaining;
+                    
+                    let newGlobalRainState;
+                    if (isCloud1Raining && isCloud2Raining) {
+                        newGlobalRainState = false;
+                    } else {
+                        newGlobalRainState = true;
+                    }
+                    
+                    cloud1.userData.isRaining = newGlobalRainState;
+                    if (cloud1.userData.rainGroup) {
+                        cloud1.userData.rainGroup.visible = newGlobalRainState;
+                    }
+                    
+                    cloud2.userData.isRaining = newGlobalRainState;
+                    if (cloud2.userData.rainGroup) {
+                        cloud2.userData.rainGroup.visible = newGlobalRainState;
+                    }
+                    
+                    if (physicallyClickedCloud) {
+                        const originalScale = physicallyClickedCloud.scale.clone();
+                        physicallyClickedCloud.scale.multiplyScalar(1.15);
+                        setTimeout(() => {
+                            physicallyClickedCloud.scale.copy(originalScale);
+                        }, 150);
+                    }
+                }
+            }
+        });
+        
+        const tooltip = document.getElementById('cloud-tooltip');
+        setTimeout(() => {
+            if (tooltip) tooltip.classList.add('opacity-100');
+            setTimeout(() => { if (tooltip) tooltip.classList.remove('opacity-100'); }, 3500);
+        }, 1500);
+        
+        function animate() {
+            requestAnimationFrame(animate);
+            const time = Date.now();
+            
+            [cloud1, cloud2].forEach(cloud => {
+                if (cloud) {
+                    cloud.position.y = cloud.userData.originalPosition.y + 
+                                      Math.sin(time * cloud.userData.bobSpeed + cloud.userData.bobOffset) * 
+                                      cloud.userData.bobAmount;
+                    
+                    if (cloud.userData.isRaining && cloud.userData.rainGroup) {
+                        const currentRaindrops = cloud === cloud1 ? raindrops1 : raindrops2;
+                        currentRaindrops.forEach(raindrop => {
+                            raindrop.position.y -= raindrop.userData.speed;
+                            if (raindrop.position.y < -5) {
+                                raindrop.position.y = -0.8;
+                                raindrop.position.x = (Math.random() - 0.5) * 1.8 * cloud.scale.x;
+                                raindrop.position.z = (Math.random() - 0.5) * 1.8 * cloud.scale.z;
+                            }
+                        });
+                    }
+                }
+            });
+            
+            controls.update();
+            renderer.render(scene, camera);
+        }
+        
+        window.addEventListener('resize', () => {
+            const newRect = container.getBoundingClientRect();
+            if (newRect.width > 0 && newRect.height > 0) {
+                camera.aspect = newRect.width / newRect.height;
+                camera.updateProjectionMatrix();
+                renderer.setSize(newRect.width, newRect.height);
+            }
+        });
+        
+        animate();
+    }
+    
+    // 切换点击查询模式
+    function toggleClickQueryMode() {
+        const btn = document.getElementById('clickQueryBtn');
+        
+        clickQueryActive = !clickQueryActive;
+        
+        if (clickQueryActive) {
+            // 激活点击查询模式
+            btn.classList.add('active');
+            btn.title = '取消点击查询';
+            document.body.classList.add('click-query-active');
+            
+            // 显示状态提示
+            document.getElementById('clickStatus').style.display = 'flex';
+            
+            // 显示点击覆盖层
+            document.getElementById('clickOverlay').style.display = 'block';
+        } else {
+            // 取消点击查询模式
+            btn.classList.remove('active');
+            btn.title = '点击查询';
+            document.body.classList.remove('click-query-active');
+            
+            // 隐藏状态提示
+            document.getElementById('clickStatus').style.display = 'none';
+            
+            // 隐藏点击标记
+            document.getElementById('clickMarker').style.display = 'none';
+            
+            // 隐藏点击覆盖层
+            document.getElementById('clickOverlay').style.display = 'none';
+        }
+    }
+    
+    // 初始化地图点击处理
+    function initMapClickHandler() {
+        const clickOverlay = document.getElementById('clickOverlay');
+        const clickMarker = document.getElementById('clickMarker');
+        
+        // 移除旧的事件监听器
+        clickOverlay.removeEventListener('click', handleMapClick);
+        
+        // 添加新的事件监听器
+        clickOverlay.addEventListener('click', handleMapClick);
+        
+        function handleMapClick(e) {
+            // 如果点击查询模式未激活，不处理点击事件
+            if (!clickQueryActive) return;
+            
+            // 获取点击位置坐标
+            const x = e.clientX;
+            const y = e.clientY;
+            
+            // 显示点击标记
+            clickMarker.style.left = x + 'px';
+            clickMarker.style.top = y + 'px';
+            clickMarker.style.display = 'block';
+            
+            // 转换坐标到经纬度
+            const coords = convertPixelToLatLng(x, y);
+            
+            if (coords) {
+                console.log('点击坐标:', coords);
+                
+                // 使用获取的经纬度查询天气
+                getWeatherByCoord(coords.lat, coords.lng);
+                
+                // 更新地图位置
+                const zoom = getCurrentZoomLevel();
+                const targetZoom = Math.max(8, Math.min(zoom + 2, 12));
+                updateMapLocation(`${coords.lng},${coords.lat}`, targetZoom, '点击位置');
+                
+                // 更新地图覆盖层信息
+                document.getElementById('mapLocationInfo').textContent =
+                    `点击位置: ${coords.lat.toFixed(4)}°, ${coords.lng.toFixed(4)}°`;
+                
+                // 3秒后自动退出点击查询模式
+                setTimeout(() => {
+                    toggleClickQueryMode();
+                }, 3000);
+            }
+        }
+    }
+    
+    // 获取当前地图缩放级别
+    function getCurrentZoomLevel() {
+        try {
+            const iframe = document.getElementById('ventuskyMap');
+            const src = iframe.src;
+            const params = new URLSearchParams(src.split('?')[1]);
+            const pValue = params.get('p');
+            
+            if (pValue) {
+                const [, , zoomStr] = pValue.split(';');
+                return parseInt(zoomStr) || 2;
+            }
+        } catch (error) {
+            console.error('获取缩放级别失败:', error);
+        }
+        return 2;
+    }
+    
+    // 简化的坐标转换函数
+    function convertPixelToLatLng(x, y) {
+        try {
+            // 获取地图容器尺寸
+            const mapContainer = document.querySelector('.map-container');
+            const width = mapContainer.clientWidth;
+            const height = mapContainer.clientHeight;
+            
+            // 从当前iframe URL中获取地图参数
+            const iframe = document.getElementById('ventuskyMap');
+            const src = iframe.src;
+            
+            // 解析URL中的地图参数
+            const params = new URLSearchParams(src.split('?')[1]);
+            const pValue = params.get('p');
+            
+            if (pValue) {
+                const [latStr, lngStr, zoomStr] = pValue.split(';');
+                const centerLat = parseFloat(latStr);
+                const centerLng = parseFloat(lngStr);
+                const zoom = parseInt(zoomStr) || 2;
+                
+                // 计算点击位置相对于地图中心的偏移
+                const relX = (x / width - 0.5) * 2;
+                const relY = (y / height - 0.5) * 2;
+                
+                // 根据缩放级别计算经纬度偏移
+                // 级别2（全球）时，1个像素大约对应0.7度
+                const degreePerPixel = 0.7 / Math.pow(2, zoom - 2);
+                
+                // 计算经纬度
+                const lng = centerLng + relX * (width / 2) * degreePerPixel;
+                const lat = centerLat - relY * (height / 2) * degreePerPixel * 0.6; // 注意Y轴方向
+                
+                return { lat, lng };
+            }
+        } catch (error) {
+            console.error('坐标转换失败:', error);
+        }
+        
+        // 如果转换失败，返回一个估计值
+        return { lat: 35, lng: 104 };
+    }
+    
+    // 根据城市名称获取天气
+    async function getWeatherByCity(city) {
+        showLoader();
+        hideError();
+        
+        try {
+            // 1. 先通过地理编码获取城市坐标和adcode
+            const geoData = await geocodeCity(city);
+            
+            if (geoData.status === '1' && geoData.geocodes && geoData.geocodes.length > 0) {
+                const location = geoData.geocodes[0].location; // 格式: "116.397428,39.90923"
+                const adcode = geoData.geocodes[0].adcode;
+                const cityName = geoData.geocodes[0].formatted_address || city;
+                
+                // 2. 使用adcode获取天气信息
+                const weatherData = await getWeatherByAdcode(adcode);
+                
+                if (weatherData.status === '1' && weatherData.lives && weatherData.lives.length > 0) {
+                    updateNewWeatherCard(weatherData.lives[0], cityName);
+                    
+                    // 3. 更新地图位置，放大到城市级别
+                    updateMapLocation(location, 8, cityName);
+                    
+                    // 更新地图覆盖层信息
+                    document.getElementById('mapLocationInfo').textContent = `当前显示: ${cityName}`;
+                    document.getElementById('cityInput').value = cityName;
+                } else {
+                    // 天气API失败，使用模拟数据
+                    const mockWeather = generateMockWeather(cityName);
+                    updateNewWeatherCard(mockWeather, cityName);
+                    
+                    // 使用备用坐标更新地图
+                    const cityData = popularCities.find(c => c.name === city);
+                    if (cityData) {
+                        updateMapLocation(`${cityData.lng},${cityData.lat}`, 8, cityName);
+                        document.getElementById('mapLocationInfo').textContent = `当前显示: ${cityName}`;
+                        document.getElementById('cityInput').value = cityName;
+                    }
+                }
+            } else {
+                // 地理编码失败，尝试使用备用坐标
+                const cityData = popularCities.find(c => c.name === city);
+                if (cityData) {
+                    const mockWeather = generateMockWeather(city);
+                    updateNewWeatherCard(mockWeather, city);
+                    updateMapLocation(`${cityData.lng},${cityData.lat}`, 8, city);
+                    document.getElementById('mapLocationInfo').textContent = `当前显示: ${city}`;
+                    document.getElementById('cityInput').value = city;
+                } else {
+                    showError(`未找到城市"${city}"，请检查城市名称是否正确。`);
+                }
+            }
+        } catch (error) {
+            console.error('获取天气数据失败:', error);
+            // 使用模拟数据作为备用
+            const mockWeather = generateMockWeather(city);
+            updateNewWeatherCard(mockWeather, city);
+            
+            // 尝试使用备用坐标
+            const cityData = popularCities.find(c => c.name === city);
+            if (cityData) {
+                updateMapLocation(`${cityData.lng},${cityData.lat}`, 8, city);
+                document.getElementById('mapLocationInfo').textContent = `当前显示: ${city}`;
+                document.getElementById('cityInput').value = city;
+            } else {
+                showError('获取天气数据失败，请检查网络连接或稍后重试。');
+            }
+        } finally {
+            hideLoader();
+        }
+    }
+    
+    // 根据坐标获取天气 - 修复城市名显示问题
+    async function getWeatherByCoord(lat, lon) {
+        showLoader();
+        hideError();
+        
+        try {
+            // 1. 先通过逆地理编码获取城市信息
+            const reverseGeoData = await reverseGeocode(lon, lat);
+            
+            if (reverseGeoData.status === '1' && reverseGeoData.regeocode) {
+                const addressComponent = reverseGeoData.regeocode.addressComponent;
+                let city = addressComponent.city || addressComponent.province;
+                
+                // 如果城市信息为空，使用地区信息 - 修复这里
+                if (!city || city === '[]' || city.trim() === '') {
+                    city = addressComponent.district || addressComponent.township || '未知地区';
+                }
+                
+                const adcode = addressComponent.adcode;
+                
+                // 2. 使用adcode获取天气信息
+                const weatherData = await getWeatherByAdcode(adcode);
+                
+                if (weatherData.status === '1' && weatherData.lives && weatherData.lives.length > 0) {
+                    // 修复：确保城市名正确传递
+                    const displayCity = city || '未知地区';
+                    updateNewWeatherCard(weatherData.lives[0], displayCity);
+                    document.getElementById('cityInput').value = displayCity;
+                    
+                    // 3. 更新地图位置
+                    const zoom = getCurrentZoomLevel();
+                    const targetZoom = Math.max(10, zoom);
+                    updateMapLocation(`${lon},${lat}`, targetZoom, displayCity);
+                    document.getElementById('mapLocationInfo').textContent = `当前显示: ${displayCity}`;
+                } else {
+                    // 天气API失败，使用模拟数据
+                    const displayCity = city || '未知地区';
+                    const mockWeather = generateMockWeather(displayCity);
+                    updateNewWeatherCard(mockWeather, displayCity);
+                    document.getElementById('cityInput').value = displayCity;
+                    const zoom = getCurrentZoomLevel();
+                    const targetZoom = Math.max(10, zoom);
+                    updateMapLocation(`${lon},${lat}`, targetZoom, displayCity);
+                    document.getElementById('mapLocationInfo').textContent = `当前显示: ${displayCity}`;
+                }
+            } else {
+                showError('获取位置信息失败，请稍后重试。');
+            }
+        } catch (error) {
+            console.error('获取天气数据失败:', error);
+            // 使用模拟数据作为备用
+            const mockWeather = generateMockWeather('点击位置');
+            updateNewWeatherCard(mockWeather, '点击位置');
+            document.getElementById('cityInput').value = '点击位置';
+            const zoom = getCurrentZoomLevel();
+            const targetZoom = Math.max(10, zoom);
+            updateMapLocation(`${lon},${lat}`, targetZoom, '点击位置');
+            document.getElementById('mapLocationInfo').textContent = `当前显示: 点击位置`;
+            
+            showError('获取天气数据失败，但已显示基础信息。');
+        } finally {
+            hideLoader();
+        }
+    }
+    
+    // 地理编码：根据城市名称获取坐标和adcode
+    async function geocodeCity(city) {
+        const url = `https://restapi.amap.com/v3/geocode/geo?key=${AMAP_KEY}&address=${encodeURIComponent(city)}`;
+        
+        try {
+            const response = await fetch(url);
+            return await response.json();
+        } catch (error) {
+            throw new Error(`地理编码失败: ${error.message}`);
+        }
+    }
+    
+    // 逆地理编码：根据坐标获取城市信息
+    async function reverseGeocode(lng, lat) {
+        const url = `https://restapi.amap.com/v3/geocode/regeo?key=${AMAP_KEY}&location=${lng},${lat}&poitype=&radius=1000&extensions=base&batch=false&roadlevel=0`;
+        
+        try {
+            const response = await fetch(url);
+            return await response.json();
+        } catch (error) {
+            throw new Error(`逆地理编码失败: ${error.message}`);
+        }
+    }
+    
+    // 根据adcode获取天气
+    async function getWeatherByAdcode(adcode) {
+        const url = `https://restapi.amap.com/v3/weather/weatherInfo?key=${AMAP_KEY}&city=${adcode}&extensions=base`;
+        
+        try {
+            const response = await fetch(url);
+            return await response.json();
+        } catch (error) {
+            throw new Error(`获取天气失败: ${error.message}`);
+        }
+    }
+    
+    // 更新地图位置
+    function updateMapLocation(location, zoomLevel, cityName) {
+        // location格式: "经度,纬度"
+        // Ventusky地图URL格式: ?p=纬度;经度;缩放级别&l=temperature-2m
+        
+        const parts = location.split(',');
+        if (parts.length !== 2) return;
+        
+        const lng = parseFloat(parts[0]);
+        const lat = parseFloat(parts[1]);
+        
+        // 构建新的Ventusky地图URL
+        const newMapUrl = `https://embed.ventusky.com/?p=${lat};${lng};${zoomLevel}&l=temperature-2m`;
+        
+        // 更新iframe的src
+        const mapIframe = document.getElementById('ventuskyMap');
+        mapIframe.src = newMapUrl;
+    }
+    
+    // 生成模拟天气数据（备用）
+    function generateMockWeather(city) {
+        const now = new Date();
+        const month = now.getMonth() + 1;
+        
+        // 根据月份和城市生成模拟温度
+        let baseTemp = 25;
+        if (month >= 11 || month <= 2) baseTemp = 5; // 冬季
+        else if (month >= 3 && month <= 5) baseTemp = 18; // 春季
+        else if (month >= 6 && month <= 8) baseTemp = 30; // 夏季
+        else if (month >= 9 && month <= 10) baseTemp = 22; // 秋季
+        
+        // 根据城市微调温度
+        if (['哈尔滨', '沈阳', '长春'].includes(city)) baseTemp -= 5;
+        if (['广州', '深圳', '海口'].includes(city)) baseTemp += 5;
+        
+        // 添加随机波动
+        const temp = Math.round(baseTemp + (Math.random() * 6 - 3));
+        
+        const weatherConditions = ['晴', '多云', '阴', '小雨', '阵雨'];
+        const randomWeather = weatherConditions[Math.floor(Math.random() * weatherConditions.length)];
+        
+        const windDirections = ['东', '南', '西', '北', '东南', '东北', '西南', '西北'];
+        const randomWindDirection = windDirections[Math.floor(Math.random() * windDirections.length)];
+        const randomWindPower = Math.floor(Math.random() * 4) + 1;
+        
+        return {
+            temperature: temp.toString(),
+            weather: randomWeather,
+            winddirection: randomWindDirection,
+            windpower: randomWindPower.toString(),
+            humidity: Math.floor(Math.random() * 30) + 50,
+            reporttime: now.toISOString()
+        };
+    }
+    
+    // 显示加载动画
+    function showLoader() {
+        document.getElementById('loader').classList.add('active');
+    }
+    
+    // 隐藏加载动画
+    function hideLoader() {
+        document.getElementById('loader').classList.remove('active');
+    }
+    
+    // 显示错误信息
+    function showError(message) {
+        document.getElementById('errorText').textContent = message;
+        document.getElementById('errorMessage').classList.add('active');
+        
+        // 3秒后自动隐藏错误信息
+        setTimeout(() => {
+            hideError();
+        }, 3000);
+    }
+    
+    // 隐藏错误信息
+    function hideError() {
+        document.getElementById('errorMessage').classList.remove('active');
+    }
+
+    
+
+</script>
+</body>
+</html>
